@@ -1,5 +1,5 @@
-out/
-state/
-__pycache__/
 *.pyc
-serve.log
+__pycache__/
+out/
+serve*.log
+state/
