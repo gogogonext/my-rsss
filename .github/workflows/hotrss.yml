@@ -11,6 +11,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: pages
@@ -45,7 +46,9 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages
           path: ./out
+          retention-days: 1
 
       - name: 发布
         id: deploy
