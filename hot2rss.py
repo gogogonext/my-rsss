@@ -434,12 +434,14 @@ def build_rss(slug, name, db, base_url=""):
                 body.append("<p>" + "<br/>".join(escape(x) for x in desc.split("\n") if x.strip()) + "</p>")
         if v.get("link"):
             body.append(f'<p><a href="{escape(v["link"])}">查看原文</a></p>')
+        _html = " ".join(body)
         out += ["<item>",
                 f"<title>{escape(v['title'])}</title>",
                 f"<link>{escape(v.get('link', ''))}</link>",
                 f'<guid isPermaLink="false">{guid_of(slug, v["title"])}</guid>',
                 f"<pubDate>{rfc822(ts)}</pubDate>",
-                f"<description><![CDATA[{' '.join(body) or escape(v['title'])}]]></description>",
+                f"<description>{escape(_html or v['title'])}</description>",
+                f"<content:encoded>{escape(_html)}</content:encoded>",
                 "</item>"]
     out += ["</channel>", "</rss>"]
     return "\n".join(out)
@@ -479,8 +481,23 @@ def collect(deep=False, threads=8, lite=False):
     """返回 [(slug, name, [items])]"""
     jobs = {}
     results = {}
+    TP_CACHE = os.path.join(ROOT, "state", "tophub_home.html")
+
+    def fetch_tophub():
+        try:
+            h = fetch("https://tophub.today/")
+            os.makedirs(os.path.dirname(TP_CACHE), exist_ok=True)
+            with open(TP_CACHE, "w", encoding="utf-8") as f:
+                f.write(h)
+            return h
+        except Exception as e:                        # noqa: BLE001
+            if os.path.exists(TP_CACHE):
+                print(f"  ! tophub 直连失败({e})，回退到本地快照")
+                return open(TP_CACHE, encoding="utf-8").read()
+            raise
+
     with ThreadPoolExecutor(threads) as ex:
-        jobs[ex.submit(fetch, "https://tophub.today/")] = "tophub"
+        jobs[ex.submit(fetch_tophub)] = "tophub"
         for slug, name, fn in API_SOURCES:
             jobs[ex.submit(fn)] = slug
         for fut in as_completed(jobs):
