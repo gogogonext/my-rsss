@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-hot2rss —— 把今日热榜 / 各家新闻热榜聚合成 RSS
+sync —— 定时拉取若干列表并输出 XML
 纯标准库，手机 proot 环境可直接跑。
 
 用法:
@@ -431,7 +431,7 @@ def build_rss(slug, name, db, base_url=""):
            "<channel>",
            f"<title>{escape(name)}</title>",
            f"<link>{escape(base_url + '/feeds/' + slug + '.xml')}</link>",
-           f"<description>{escape(name)} · 热榜聚合</description>",
+           f"<description>{escape(name)}</description>",
            "<language>zh-cn</language>",
            f"<lastBuildDate>{now}</lastBuildDate>",
            "<ttl>10</ttl>",
@@ -468,7 +468,7 @@ def build_rss(slug, name, db, base_url=""):
 
 def build_opml(feeds, base_url):
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
-             '<opml version="2.0"><head><title>热榜 RSS</title></head><body>',
+             '<opml version="2.0"><head><title>feeds</title></head><body>',
              '<outline text="热榜" title="热榜">']
     for slug, name in feeds:
         lines.append(f'<outline type="rss" text="{escape(name)}" title="{escape(name)}" '
@@ -486,13 +486,14 @@ def build_index(feeds, base_url, html_index=True):
     rows = "\n".join(
         f'<tr><td>{escape(name)}</td><td><a href="{pre}/feeds/{slug}.xml">{slug}.xml</a></td></tr>'
         for slug, name in feeds)
-    page = f"""<!doctype html><meta charset="utf-8"><title>热榜 RSS</title>
+    page = f"""<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>index</title>
 <style>body{{font:15px/1.7 -apple-system,sans-serif;margin:16px;max-width:760px}}
 td{{padding:6px 10px;border-bottom:1px solid #eee}}a{{color:#0b6bff;text-decoration:none}}</style>
-<h3>热榜 RSS · {time.strftime('%Y-%m-%d %H:%M')}</h3>
-<p><a href="{pre}/opml.xml">下载 OPML 一键导入</a></p>
+<h3>{time.strftime('%Y-%m-%d %H:%M')}</h3>
+<p><a href="{pre}/opml.xml">opml</a></p>
 <table>{rows}</table>"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page)
+    open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8").write("User-agent: *\nDisallow: /\n")
 
 
 # ---------------------------------------------------------------- 主流程
