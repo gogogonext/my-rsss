@@ -461,14 +461,15 @@ def build_index(feeds, base_url, html_index=True):
     open(os.path.join(OUT, "opml.xml"), "w", encoding="utf-8").write(build_opml(feeds, base_url))
     if not html_index:
         return
+    pre = base_url.rstrip("/") if base_url else ""
     rows = "\n".join(
-        f'<tr><td>{escape(name)}</td><td><a href="/feeds/{slug}.xml">/feeds/{slug}.xml</a></td></tr>'
+        f'<tr><td>{escape(name)}</td><td><a href="{pre}/feeds/{slug}.xml">{slug}.xml</a></td></tr>'
         for slug, name in feeds)
     page = f"""<!doctype html><meta charset="utf-8"><title>热榜 RSS</title>
 <style>body{{font:15px/1.7 -apple-system,sans-serif;margin:16px;max-width:760px}}
 td{{padding:6px 10px;border-bottom:1px solid #eee}}a{{color:#0b6bff;text-decoration:none}}</style>
 <h3>热榜 RSS · {time.strftime('%Y-%m-%d %H:%M')}</h3>
-<p><a href="/opml.xml">下载 OPML 一键导入</a></p>
+<p><a href="{pre}/opml.xml">下载 OPML 一键导入</a></p>
 <table>{rows}</table>"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page)
 
