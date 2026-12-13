@@ -8,15 +8,20 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 
 concurrency:
-  group: hotrss
+  group: pages
   cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,10 +41,12 @@ jobs:
           python3 hot2rss.py build --lite \
             --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
 
-      - name: 发布到 gh-pages
-        uses: peaceiris/actions-gh-pages@v4
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./out
-          publish_branch: gh-pages
-          commit_message: "rss: ${{ github.run_number }}"
+          path: ./out
+
+      - name: 发布
+        id: deploy
+        uses: actions/deploy-pages@v4
