@@ -322,6 +322,10 @@ def extract_article(url, limit=6000):
     return best[:limit]
 
 
+# 客户端抓不到正文的平台：link 改指向百度资讯搜索，点开即可读
+FALLBACK_HOST = ("s.weibo.com", "weibo.com", "douyin.com", "iesdouyin.com",
+                 "toutiao.com", "kuaishou.com", "bilibili.com", "zhihu.com/search")
+
 SKIP_HOST = ("s.weibo.com", "weibo.com", "baidu.com", "douyin.com", "toutiao.com",
              "remai.today", "so.com", "google.com", "zhihu.com/search")
 CACHE_F = os.path.join(ROOT, "state", "article_cache.json")
@@ -332,6 +336,16 @@ def _cache():
         return json.load(open(CACHE_F, encoding="utf-8"))
     except Exception:
         return {}
+
+
+def rewrite_links(items):
+    """反爬平台的搜索页换成百度资讯搜索，原始链接留在 desc 里。"""
+    for it in items:
+        u = it.get("link", "")
+        if u and any(h in u for h in FALLBACK_HOST):
+            q = urllib.parse.quote(it.get("title", ""))
+            it["orig"] = u
+            it["link"] = f"https://www.baidu.com/s?tn=news&wd={q}"
 
 
 def deep_enrich(items, threads=6, cap=12):
@@ -390,9 +404,12 @@ def update_state(slug, items):
                 db[g]["desc"] = it["desc"]
             if it.get("link"):
                 db[g]["link"] = it["link"]
+            if it.get("orig"):
+                db[g]["orig"] = it["orig"]
         else:
             db[g] = {"title": it["title"], "link": it.get("link", ""),
                      "desc": it.get("desc", ""), "hot": it.get("hot", ""),
+                     "orig": it.get("orig", ""),
                      "first": it.get("pub") or now, "last": now}
     # 只保留最近的
     ordered = sorted(db.items(), key=lambda kv: kv[1].get("first", 0), reverse=True)[:MAX_KEEP * 2]
@@ -433,7 +450,9 @@ def build_rss(slug, name, db, base_url=""):
             else:
                 body.append("<p>" + "<br/>".join(escape(x) for x in desc.split("\n") if x.strip()) + "</p>")
         if v.get("link"):
-            body.append(f'<p><a href="{escape(v["link"])}">查看原文</a></p>')
+            body.append(f'<p><a href="{escape(v["link"])}">搜索这条新闻</a></p>')
+        if v.get("orig"):
+            body.append(f'<p><a href="{escape(v["orig"])}">原平台页面</a></p>')
         _html = " ".join(body)
         out += ["<item>",
                 f"<title>{escape(v['title'])}</title>",
@@ -534,6 +553,8 @@ def collect(deep=False, threads=8, lite=False):
                 feeds.append((slug, n["name"] + (" · " + n["sub"] if n["sub"] else ""), n["items"]))
         except Exception as e:                       # noqa: BLE001
             print("  ! tophub 解析失败:", e)
+    for _slug, _name, items in feeds:
+        rewrite_links(items)
     if deep:
         for slug, name, items in feeds:
             deep_enrich(items)
