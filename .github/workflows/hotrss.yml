@@ -1,0 +1,45 @@
+name: hotrss
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hotrss
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 恢复榜单历史
+        uses: actions/cache@v4
+        with:
+          path: state
+          key: hotrss-state-${{ github.run_number }}
+          restore-keys: hotrss-state-
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 生成 RSS（仅热榜层）
+        run: |
+          python3 hot2rss.py build --lite \
+            --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+
+      - name: 发布到 gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
+          publish_branch: gh-pages
+          commit_message: "rss: ${{ github.run_number }}"
