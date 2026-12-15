@@ -419,7 +419,7 @@ def update_state(slug, items):
 
 
 def rfc822(ts):
-    return time.strftime("%a, %d %b %Y %H:%M:%S +0800", time.localtime(ts))
+    return time.strftime("%a, %d %b %Y %H:%M:%S +0000", time.gmtime(ts))
 
 
 def build_rss(slug, name, db, base_url=""):
