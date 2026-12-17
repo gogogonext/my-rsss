@@ -8,10 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
-  actions: write
+  contents: write
 
 concurrency:
   group: pages
@@ -20,9 +17,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy2.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -42,20 +36,10 @@ jobs:
           python3 sync.py build --lite \
             --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
 
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          name: github-pages
-          path: ./out
-          retention-days: 1
-
       - name: 发布
-        id: deploy
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-
-      - name: 发布重试
-        id: deploy2
-        if: steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
+          publish_branch: gh-pages
+          force_orphan: true
