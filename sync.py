@@ -234,14 +234,25 @@ def src_weibo():
 
 
 def src_bili():
-    """B 站热门需要 wbi 签名，这里退化用 tophub 的 B 站节点。"""
+    """B 站热门：官方 popular 接口，不需要 wbi 签名。"""
     try:
-        node = parse_tophub_node(fetch("https://tophub.today/n/WnBe01o371"))
-        if node["items"]:
-            return node["items"]
+        d = jsonget("https://api.bilibili.com/x/web-interface/popular?ps=50&pn=1")
+        out = []
+        for v in (d.get("data") or {}).get("list", []):
+            bvid = v.get("bvid") or ""
+            if not bvid:
+                continue
+            stat = v.get("stat") or {}
+            view = stat.get("view") or 0
+            out.append({
+                "title": strip_tags(v.get("title") or ""),
+                "link": f"https://www.bilibili.com/video/{bvid}",
+                "desc": (v.get("desc") or "")[:200],
+                "hot": f"{view / 10000:.1f}万" if view else "",
+            })
+        return out
     except Exception:
-        pass
-    return []
+        return []
 
 
 FULL_SOURCES = [
@@ -338,11 +349,28 @@ def _cache():
         return {}
 
 
+def video_embed(url):
+    """识别 B站 / AcFun 视频页，返回可嵌入的播放器地址。"""
+    u = url or ""
+    m = re.search(r"bilibili\.com/video/(BV[0-9A-Za-z]+)", u)
+    if m:
+        return f"https://player.bilibili.com/player.html?bvid={m.group(1)}&page=1"
+    m = re.search(r"bilibili\.com/video/av(\d+)", u)
+    if m:
+        return f"https://player.bilibili.com/player.html?aid={m.group(1)}&page=1"
+    m = re.search(r"acfun\.cn/v/(ac\d+)", u)
+    if m:
+        return f"https://www.acfun.cn/player/{m.group(1)}"
+    return ""
+
+
 def rewrite_links(items):
     """反爬平台的搜索页换成百度资讯搜索，原始链接留在 desc 里。"""
     for it in items:
         u = it.get("link", "")
         if u and any(h in u for h in FALLBACK_HOST):
+            if video_embed(u):            # 视频条目保留原链接
+                continue
             q = urllib.parse.quote(it.get("title", ""))
             it["orig"] = u
             it["link"] = f"https://www.baidu.com/s?tn=news&wd={q}"
@@ -441,7 +469,15 @@ def build_rss(slug, name, db, base_url=""):
         ts = v.get("first") or int(time.time())
         hot = v.get("hot") or ""
         desc = v.get("desc") or ""
+        link_url = v.get("link", "")
+        orig_url = v.get("orig", "")
+        emb = video_embed(orig_url or link_url)
+        if emb and orig_url:
+            link_url = orig_url
         body = []
+        if emb:
+            body.append(f'<iframe src="{escape(emb)}" width="100%" height="360" '
+                        'frameborder="0" allowfullscreen="true" scrolling="no"></iframe>')
         if hot:
             body.append(f"<p><b>热度：</b>{escape(hot)}</p>")
         if desc:
@@ -449,14 +485,17 @@ def build_rss(slug, name, db, base_url=""):
                 body.append(desc)                      # 已是 HTML（全文源）
             else:
                 body.append("<p>" + "<br/>".join(escape(x) for x in desc.split("\n") if x.strip()) + "</p>")
-        if v.get("link"):
-            body.append(f'<p><a href="{escape(v["link"])}">搜索这条新闻</a></p>')
-        if v.get("orig"):
-            body.append(f'<p><a href="{escape(v["orig"])}">原平台页面</a></p>')
+        if emb:
+            body.append(f'<p><a href="{escape(link_url)}">打开视频页</a></p>')
+        else:
+            if v.get("link"):
+                body.append(f'<p><a href="{escape(v["link"])}">搜索这条新闻</a></p>')
+            if v.get("orig"):
+                body.append(f'<p><a href="{escape(v["orig"])}">原平台页面</a></p>')
         _html = " ".join(body)
         out += ["<item>",
                 f"<title>{escape(v['title'])}</title>",
-                f"<link>{escape(v.get('link', ''))}</link>",
+                f"<link>{escape(link_url)}</link>",
                 f'<guid isPermaLink="false">{guid_of(slug, v["title"])}</guid>',
                 f"<pubDate>{rfc822(ts)}</pubDate>",
                 f"<description>{escape(_html or v['title'])}</description>",
@@ -576,6 +615,10 @@ def build(deep=False, base_url="", lite=False):
         if not items:
             continue
         db = update_state(slug, items)
+        if slug == "bili-hot":
+            db = {k: x for k, x in db.items()
+                  if "bilibili.com/video" in (x.get("link") or "")}
+            save_state(slug, db)
         xml = build_rss(slug, name, db, base_url)
         open(os.path.join(OUT, "feeds", slug + ".xml"), "w", encoding="utf-8").write(xml)
         written.append((slug, name))
