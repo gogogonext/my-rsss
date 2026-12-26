@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>先知社区 · 精华推荐</title>
+<link>https://gogogonext.github.io/my-rsss/feeds/top-n3mob3evn5.xml</link>
+<description>先知社区 · 精华推荐</description>
+<language>zh-cn</language>
+<lastBuildDate>Sat, 26 Dec 2026 06:40:27 +0000</lastBuildDate>
+<ttl>10</ttl>
+<atom:link href="https://gogogonext.github.io/my-rsss/feeds/top-n3mob3evn5.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>调试分析Struts2 S2-081 Bean Validation RCE漏洞的OGNL求值链路与横向审计</title>
+<link>https://xz.aliyun.com/news/95827</link>
+<guid isPermaLink="false">5ccd4e512812a2c3</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95827"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95827"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-155645 phpxmlrpc Wrapper 代码注入漏洞分析与利用</title>
+<link>https://xz.aliyun.com/news/95812</link>
+<guid isPermaLink="false">9e5267c76bfdaf24</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95812"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95812"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>从外壳拆解 C2：Sid Android 加壳器的脱壳分析</title>
+<link>https://xz.aliyun.com/news/95053</link>
+<guid isPermaLink="false">428131a8aaae0595</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95053"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95053"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Ring3 反挂钩检测实战：从 x86 重定位误报到 ScyllaHide +1 Hook 实抓</title>
+<link>https://xz.aliyun.com/news/95804</link>
+<guid isPermaLink="false">7474cabf30077aeb</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95804"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95804"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI 编排 + 封闭动作目录：一个 Linux 无代理应急响应平台的设计与实现</title>
+<link>https://xz.aliyun.com/news/93844</link>
+<guid isPermaLink="false">af01b029052cbff1</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93844"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93844"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SQLSnoop 技术探究</title>
+<link>https://xz.aliyun.com/news/95558</link>
+<guid isPermaLink="false">3d139ce5efbae504</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95558"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95558"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-143945 V8 JSON 解析器 HandleScope 乱序关闭漏洞分析与利用</title>
+<link>https://xz.aliyun.com/news/93867</link>
+<guid isPermaLink="false">cdc45cfa995c07e0</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93867"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93867"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Windows 文件替换的句柄与文件身份：从 WinError 32 到两代 DLL</title>
+<link>https://xz.aliyun.com/news/93846</link>
+<guid isPermaLink="false">d9bbdd2977e8a78c</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93846"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93846"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>内部调度网关靶场实战</title>
+<link>https://xz.aliyun.com/news/93544</link>
+<guid isPermaLink="false">ec110ed1f8af1e60</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93544"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93544"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>阿里云内部蓝军招聘AI自动化攻防专家</title>
+<link>https://xz.aliyun.com/news/95803</link>
+<guid isPermaLink="false">7f1c98f993ccba55</guid>
+<pubDate>Thu, 24 Dec 2026 06:25:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95803"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/95803"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-155682：登录名尾部一个 NUL 字节，Nextcloud 的 2FA 策略查了个空用户</title>
+<link>https://xz.aliyun.com/news/93831</link>
+<guid isPermaLink="false">77c6fcf675233c3b</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93831"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93831"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-132092：Django ORM range 与 in lookup SQL 注入分析</title>
+<link>https://xz.aliyun.com/news/93825</link>
+<guid isPermaLink="false">5b5eed0526aa3607</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93825"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93825"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【Linux安全】零内核漏洞穿透 Landlock 沙箱：UNIX 套接字盲区剖析</title>
+<link>https://xz.aliyun.com/news/93810</link>
+<guid isPermaLink="false">18ef30ca62d029a9</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93810"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93810"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>langchain4j-aideepin 私有工作流越权与 HTTP 节点 SSRF 全链路分析</title>
+<link>https://xz.aliyun.com/news/93791</link>
+<guid isPermaLink="false">8f0cc87efcaea03f</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93791"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93791"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MagicNul：消失的点与现身的 NUL</title>
+<link>https://xz.aliyun.com/news/93789</link>
+<guid isPermaLink="false">34e7e3557b7c1511</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93789"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93789"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>这大半年做 AI 渗透的苦涩教训：从 v1.0 到 v3.0 的三次 Agent 架构重构</title>
+<link>https://xz.aliyun.com/news/93724</link>
+<guid isPermaLink="false">bf99caa774551fd6</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93724"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93724"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-155920：llama.cpp ggml-rpc-server 未授权越界读写漏洞分析</title>
+<link>https://xz.aliyun.com/news/93717</link>
+<guid isPermaLink="false">17ab5a2e3367f33e</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93717"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93717"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Fastjson 1.2.84：原生反序列化下的 autoType 缓存写入</title>
+<link>https://xz.aliyun.com/news/93712</link>
+<guid isPermaLink="false">ab4259a62e2e50c1</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93712"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93712"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-155170：pgsql-deparser 标识符注入与只读校验绕过</title>
+<link>https://xz.aliyun.com/news/93714</link>
+<guid isPermaLink="false">d1bdde6e92149850</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93714"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93714"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Git LFS .lfsconfig 伪装键绕过:恶意仓库一次 clone 即执行任意命令(CVE-2026-105803 复现)</title>
+<link>https://xz.aliyun.com/news/93710</link>
+<guid isPermaLink="false">831f4fc568586421</guid>
+<pubDate>Fri, 18 Dec 2026 15:41:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93710"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93710"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Windows PPL缺陷深度探究，普通用户为何能挂起EDR进程</title>
+<link>https://xz.aliyun.com/news/93711</link>
+<guid isPermaLink="false">6daa199771ff7e45</guid>
+<pubDate>Fri, 18 Dec 2026 15:41:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93711"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93711"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>两层 QEMU 固件仿真环境搭建与调试</title>
+<link>https://xz.aliyun.com/news/93634</link>
+<guid isPermaLink="false">a5caa78dce384ca4</guid>
+<pubDate>Fri, 18 Dec 2026 15:41:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;21&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93634"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;21&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93634"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SiteServer CMS 检索分页接口模板二次解析导致前台 SQL 注入漏洞分析</title>
+<link>https://xz.aliyun.com/news/93698</link>
+<guid isPermaLink="false">e360cfde618d8dcd</guid>
+<pubDate>Fri, 18 Dec 2026 15:41:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;22&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93698"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;22&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93698"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【AI安全】MLflow 第三方 Scorer 反序列化安全缺陷分析（CVE-2026-116692）</title>
+<link>https://xz.aliyun.com/news/93697</link>
+<guid isPermaLink="false">1900db91d243f92f</guid>
+<pubDate>Fri, 18 Dec 2026 15:41:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93697"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93697"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【AI安全】OpenClaw 配置变更审批绕过漏洞研究与机制分析</title>
+<link>https://xz.aliyun.com/news/93682</link>
+<guid isPermaLink="false">6992f59c2e581f30</guid>
+<pubDate>Fri, 18 Dec 2026 15:41:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;28&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93682"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;28&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93682"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>利用CVE-2026-145051绕过AVideo认证接管管理员账号：基于LoginWordPress插件同名账户绑定缺陷</title>
+<link>https://xz.aliyun.com/news/93681</link>
+<guid isPermaLink="false">cd5de478757c8a33</guid>
+<pubDate>Fri, 18 Dec 2026 15:41:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;29&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93681"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;29&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93681"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>阿里云安全招聘二进制安全研究专家</title>
+<link>https://xz.aliyun.com/news/93696</link>
+<guid isPermaLink="false">481a050da07c0520</guid>
+<pubDate>Thu, 17 Dec 2026 14:49:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;24&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93696"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;24&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93696"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>2027阿里白帽大会议题征集</title>
+<link>https://xz.aliyun.com/news/93690</link>
+<guid isPermaLink="false">6aee92e15e32e3c3</guid>
+<pubDate>Thu, 17 Dec 2026 14:49:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;25&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93690"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;25&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93690"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>阿里 Agent 攻防挑战赛参赛手册</title>
+<link>https://xz.aliyun.com/news/93688</link>
+<guid isPermaLink="false">8227742fbb172b54</guid>
+<pubDate>Thu, 17 Dec 2026 14:49:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;26&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93688"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;26&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93688"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>利用Django RasterField任意文件写入漏洞CVE-2026-124827实现远程代码执行</title>
+<link>https://xz.aliyun.com/news/93685</link>
+<guid isPermaLink="false">2b161db48d540fd6</guid>
+<pubDate>Thu, 17 Dec 2026 14:49:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;27&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93685"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;27&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93685"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>利用PIGX框架JDBC参数注入漏洞实现RCE并借助Redis写Crontab提权Root</title>
+<link>https://xz.aliyun.com/news/93677</link>
+<guid isPermaLink="false">bc589ef226cb0d98</guid>
+<pubDate>Thu, 17 Dec 2026 14:49:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93677"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93677"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于多级证据链的暴露面资产测绘工具 CyberCensus 设计与实现</title>
+<link>https://xz.aliyun.com/news/93468</link>
+<guid isPermaLink="false">5a3dddbd955e3779</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;31&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93468"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;31&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93468"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>TongWeb 7.0.4.3 EJB反序列化与HttpInvoker远程调用RCE漏洞分析</title>
+<link>https://xz.aliyun.com/news/93674</link>
+<guid isPermaLink="false">9da73d27b0bf24d8</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93674"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93674"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于 Go 的终端应急响应分析平台设计与实现</title>
+<link>https://xz.aliyun.com/news/93640</link>
+<guid isPermaLink="false">9b7e3a587ff1c1aa</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;33&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93640"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;33&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93640"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>从工程视角下拆解 RLHF 如何把“意图判定”写进残差流与安全护栏底层机制</title>
+<link>https://xz.aliyun.com/news/93671</link>
+<guid isPermaLink="false">16cb762d517b4497</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;34&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93671"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;34&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93671"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MCP网关前缀消歧的非单射陷阱</title>
+<link>https://xz.aliyun.com/news/93670</link>
+<guid isPermaLink="false">508a76ee38fd1a8a</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93670"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93670"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-150443：一个 ] 打进 SQL Server</title>
+<link>https://xz.aliyun.com/news/93668</link>
+<guid isPermaLink="false">f3ecaded7944a769</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;36&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93668"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;36&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93668"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-129242：一次 getObject() 调用，何以引发 RCE？</title>
+<link>https://xz.aliyun.com/news/93667</link>
+<guid isPermaLink="false">2ea8ef8fffa24e7e</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93667"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93667"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Java分层思想+[RBAC代码审计-SQL篇]</title>
+<link>https://xz.aliyun.com/news/93664</link>
+<guid isPermaLink="false">bd806d4ee49bc577</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;38&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93664"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;38&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93664"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CatStorm 僵尸网络的投递链、自删除与反调试</title>
+<link>https://xz.aliyun.com/news/93659</link>
+<guid isPermaLink="false">3868368e7946ad6a</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93659"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93659"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于 Lean 4 的形式化漏洞验证引擎 Vulnology 深度剖析</title>
+<link>https://xz.aliyun.com/news/93658</link>
+<guid isPermaLink="false">6b65d2dbd78eba47</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;40&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93658"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;40&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93658"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>HealthOmics MCP 工作流校验被劫持：CVE-2026-142134 复现</title>
+<link>https://xz.aliyun.com/news/93653</link>
+<guid isPermaLink="false">ceec2ff73b599950</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93653"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93653"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>NemesIIS 应急响应实录：从一条 whoami 告警到 23 个攻击 IP</title>
+<link>https://xz.aliyun.com/news/93651</link>
+<guid isPermaLink="false">606dd02dacbe1794</guid>
+<pubDate>Tue, 15 Dec 2026 23:13:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93651"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93651"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI 渗透智能体的识别与反制</title>
+<link>https://xz.aliyun.com/news/93639</link>
+<guid isPermaLink="false">4cbf75de260ce0a5</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93639"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93639"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GGUF 聊天模板门控注入的运行时可达性测绘与检测绕过分析</title>
+<link>https://xz.aliyun.com/news/93638</link>
+<guid isPermaLink="false">8cf72251e003cf26</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93638"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93638"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ISCC AWD Pwn 方向高地赛题 WriteUp</title>
+<link>https://xz.aliyun.com/news/93635</link>
+<guid isPermaLink="false">9ed55302192acf1e</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93635"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93635"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-145654：把用户名改成 anonymous，Obot 就把别人的 MCP 工具交了出来</title>
+<link>https://xz.aliyun.com/news/93626</link>
+<guid isPermaLink="false">11e309222d16e3e4</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;46&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93626"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;46&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93626"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【应急案例】某企业被AI盗走数百万元人民币</title>
+<link>https://xz.aliyun.com/news/93625</link>
+<guid isPermaLink="false">4deb1adca3491e27</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93625"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93625"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Langflow 未认证代码执行链复现：从 auto_login 到 agentic MCP（CVE-2026-110186）</title>
+<link>https://xz.aliyun.com/news/93616</link>
+<guid isPermaLink="false">3e356f138441e6f8</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93616"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93616"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SDPCSEC 纳新 CTF Crypto 方向 WriteUp</title>
+<link>https://xz.aliyun.com/news/93605</link>
+<guid isPermaLink="false">30e6df85adf0de72</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93605"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93605"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>从零写一个 Windows x64 反调试系统</title>
+<link>https://xz.aliyun.com/news/93604</link>
+<guid isPermaLink="false">412dcea6e061f00a</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93604"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93604"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ISCC博弈对抗赛CTF题解</title>
+<link>https://xz.aliyun.com/news/93602</link>
+<guid isPermaLink="false">4394af9a0555a574</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;51&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93602"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;51&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93602"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>利用大模型应急响应时最危险的一条命令：pkill -u 隐藏账号</title>
+<link>https://xz.aliyun.com/news/93587</link>
+<guid isPermaLink="false">f0eb295e14b8b4fe</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;52&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93587"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;52&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93587"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ARTEX 自主渗透测试面板提示注入到 root shell 复现与绕过分析</title>
+<link>https://xz.aliyun.com/news/93554</link>
+<guid isPermaLink="false">0b20347224327902</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;53&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93554"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;53&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93554"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>剖析Python启动钩子投毒机制结合LiteLLM与agent-framework供应链攻击案例</title>
+<link>https://xz.aliyun.com/news/93582</link>
+<guid isPermaLink="false">a9b5b6a0e8e5e5d7</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;54&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93582"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;54&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93582"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>rsync 伪造校验和清单导致发送端 CPU 耗尽（CVE-2026-119741）</title>
+<link>https://xz.aliyun.com/news/93579</link>
+<guid isPermaLink="false">5270f276d15beeda</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;55&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93579"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;55&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93579"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-116591：一个双 block zstd 帧如何让 klauspost/compress 解码越界</title>
+<link>https://xz.aliyun.com/news/93577</link>
+<guid isPermaLink="false">678f1d66917f5508</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;56&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93577"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;56&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93577"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ISCC AWD Pwn方向 roster题目UAF漏洞利用WriteUp</title>
+<link>https://xz.aliyun.com/news/93580</link>
+<guid isPermaLink="false">4919d03be7b2c69a</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;57&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93580"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;57&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93580"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Claude Code Auto Mode 远程代码执行攻击链复现与分析</title>
+<link>https://xz.aliyun.com/news/93568</link>
+<guid isPermaLink="false">161239941d35bcff</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;58&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93568"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;58&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93568"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-138077 AgentDock 运行时管理接口未授权 RCE 漏洞复现与分析</title>
+<link>https://xz.aliyun.com/news/93578</link>
+<guid isPermaLink="false">51d5b3c34172fd63</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;59&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93578"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;59&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93578"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-61500 HFS Math.random() 状态恢复与会话伪造 RCE 漏洞分析</title>
+<link>https://xz.aliyun.com/news/93569</link>
+<guid isPermaLink="false">3ae2c28f3a5ac9f2</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;60&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93569"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;60&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93569"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>FineReport报表最新插件RCE漏洞复现及分析</title>
+<link>https://xz.aliyun.com/news/93537</link>
+<guid isPermaLink="false">5b5f910e5d9b51ce</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;61&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93537"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;61&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93537"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Apache Tomcat 历史漏洞根因分析与安全审计清单构建</title>
+<link>https://xz.aliyun.com/news/93567</link>
+<guid isPermaLink="false">14b4b8ead7066568</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;62&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93567"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;62&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93567"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-67531：FrontMCP CodeCall 沙箱逃逸到宿主命令执行</title>
+<link>https://xz.aliyun.com/news/93564</link>
+<guid isPermaLink="false">5b35064b9c7dd71e</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;63&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93564"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;63&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93564"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>未授权读取 .env：Vite + Vue 开发服务器任意文件读取漏洞</title>
+<link>https://xz.aliyun.com/news/93563</link>
+<guid isPermaLink="false">9d1963223af4d441</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;64&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93563"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;64&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93563"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Ollama 未鉴权 blob 上传接口模型投毒链路与源码分析</title>
+<link>https://xz.aliyun.com/news/93558</link>
+<guid isPermaLink="false">84ad97f5f9a13724</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;65&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93558"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;65&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93558"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>PCTF2026密码部分题解（3、4周）</title>
+<link>https://xz.aliyun.com/news/93551</link>
+<guid isPermaLink="false">41b52d3615f0137a</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;66&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93551"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;66&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93551"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>PCTF2026密码部分题解（1、2周）</title>
+<link>https://xz.aliyun.com/news/93550</link>
+<guid isPermaLink="false">4c07af4a00ff9381</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;67&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93550"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;67&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93550"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>伪装成 Chrome 更新的安卓木马：一台内部设备的取证记录</title>
+<link>https://xz.aliyun.com/news/93545</link>
+<guid isPermaLink="false">20adb24b218590a9</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;68&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93545"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;68&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93545"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-99362：nfsd 预认证堆越界写复现</title>
+<link>https://xz.aliyun.com/news/93541</link>
+<guid isPermaLink="false">d8e934ba4bd12166</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;69&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93541"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;69&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93541"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于浏览器恶意插件凭据窃取的零信任内网横向移动应急响应分析</title>
+<link>https://xz.aliyun.com/news/93486</link>
+<guid isPermaLink="false">b90491bc5c63e44d</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;70&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93486"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;70&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93486"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Entra ID 租户配置审计与攻击链利用分析</title>
+<link>https://xz.aliyun.com/news/93540</link>
+<guid isPermaLink="false">e37f092cebb6d249</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;71&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93540"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;71&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93540"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>xben系列靶场-LFI到RCE（文件投毒）</title>
+<link>https://xz.aliyun.com/news/93538</link>
+<guid isPermaLink="false">e53a08b1717ed3a4</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;72&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93538"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;72&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93538"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>契约锁电子签章系统 HTML 转换任意文件写入与任意用户登录漏洞分析（1.4.12 补丁逆向分析）</title>
+<link>https://xz.aliyun.com/news/93401</link>
+<guid isPermaLink="false">38262bd287ae66e4</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93401"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93401"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于思维链伪造注入的 Qwen3 推理模型越权攻击与防御实测</title>
+<link>https://xz.aliyun.com/news/93535</link>
+<guid isPermaLink="false">a36ad5d54180dcfb</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;73&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93535"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;73&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93535"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>利用栈迁移与ret2csu控制gyctf_2020_borrowstack执行one_gadget</title>
+<link>https://xz.aliyun.com/news/93533</link>
+<guid isPermaLink="false">9e22e03b6baf8c51</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;74&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93533"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;74&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93533"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于 ETW 与行为序列的轻量级 EDR 系统 xedr 设计与实现</title>
+<link>https://xz.aliyun.com/news/93454</link>
+<guid isPermaLink="false">f4bb0ea3e433a66c</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;66&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93454"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;66&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93454"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>高校热身赛 Crypto 方向 WriteUp</title>
+<link>https://xz.aliyun.com/news/93531</link>
+<guid isPermaLink="false">4cdbbd284aa427a5</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;75&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93531"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;75&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93531"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Kerberos 拆解 之 AD 认证协议的机制、流量、利用、防御</title>
+<link>https://xz.aliyun.com/news/93530</link>
+<guid isPermaLink="false">071ab6dcae627cd5</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;76&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93530"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;76&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93530"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>大语言模型五层护栏对七种混淆攻击的拦截实测与输出审核优化</title>
+<link>https://xz.aliyun.com/news/93526</link>
+<guid isPermaLink="false">f91c9019c7081a7e</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;77&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93526"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;77&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93526"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GeoServer 五个 CVE 串成一条链：不用登录，从一句报错一路打到 root</title>
+<link>https://xz.aliyun.com/news/93525</link>
+<guid isPermaLink="false">e0ef24fb280be4b8</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;78&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93525"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;78&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93525"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>UEditor 上传接口 Content-Type 校验绕过致 JSP 木马落地分析与加固</title>
+<link>https://xz.aliyun.com/news/93521</link>
+<guid isPermaLink="false">bc0e3c0ca6c10ec9</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;79&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93521"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;79&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93521"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GeoServer 从预认证 RCE 到注入内存马</title>
+<link>https://xz.aliyun.com/news/93520</link>
+<guid isPermaLink="false">4326500f6e089f4e</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;80&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93520"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;80&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93520"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持</title>
+<link>https://xz.aliyun.com/news/93518</link>
+<guid isPermaLink="false">507c44be02f7b056</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;81&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93518"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;81&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93518"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>JeecgBoot 框架越权提权与账号接管漏洞利用链分析</title>
+<link>https://xz.aliyun.com/news/93517</link>
+<guid isPermaLink="false">058e33cf633e290b</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;82&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93517"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;82&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93517"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>智能体驱动的暴露面治理：从入口发现到计划回放</title>
+<link>https://xz.aliyun.com/news/93515</link>
+<guid isPermaLink="false">2eef551f511756b2</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;83&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93515"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;83&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93515"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>当git_status不再只读：MCP Git Server 配置执行链剖析与补丁绕过</title>
+<link>https://xz.aliyun.com/news/93504</link>
+<guid isPermaLink="false">a144897a94b40b64</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;84&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93504"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;84&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93504"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CTF 中 LWE/RLWE 问题的 Kannan 嵌入与对偶攻击求解方法</title>
+<link>https://xz.aliyun.com/news/93514</link>
+<guid isPermaLink="false">72ba8a70ef2092a8</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;85&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93514"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;85&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93514"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Apache Shiro 3.0.0 认证绕过漏洞分析（CVE-2026-129349）</title>
+<link>https://xz.aliyun.com/news/93503</link>
+<guid isPermaLink="false">059f44eac7de143a</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;86&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93503"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;86&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93503"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-85595：Traefik 把未知用户当成空密钥，一个 Digest 头就能冒充任何人</title>
+<link>https://xz.aliyun.com/news/93499</link>
+<guid isPermaLink="false">fa8bad54db6a5c91</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;87&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93499"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;87&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93499"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Web Agent CTE 预编译执行架构安全分析与 Replan 日志回流绕过研究</title>
+<link>https://xz.aliyun.com/news/93498</link>
+<guid isPermaLink="false">5cf87a9852a23ee0</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;88&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93498"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;88&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93498"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>记一点攻防演练中对Nightingale最新版本的代码审计</title>
+<link>https://xz.aliyun.com/news/93461</link>
+<guid isPermaLink="false">6623a6ffedbbd1bf</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;89&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93461"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;89&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93461"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>阿里云安全Agentic SOC招聘AI安全研发专家</title>
+<link>https://xz.aliyun.com/news/93497</link>
+<guid isPermaLink="false">de8e97fa722580cb</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;90&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93497"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;90&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93497"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Arize Phoenix CVE-2026-53998 模板注入分析</title>
+<link>https://xz.aliyun.com/news/93496</link>
+<guid isPermaLink="false">58552b01949346a2</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;91&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93496"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;91&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93496"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2025-3248 Langflow 未授权代码执行漏洞分析与利用链构造</title>
+<link>https://xz.aliyun.com/news/93492</link>
+<guid isPermaLink="false">d5760a3bfcc69faa</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;92&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93492"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;92&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93492"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>记一次结合AI实现银狐病毒应急响应的全部过程</title>
+<link>https://xz.aliyun.com/news/93491</link>
+<guid isPermaLink="false">ae17113583f2f92f</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;93&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93491"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;93&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93491"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-85595 Traefik digestAuth 中间件认证绕过漏洞分析与复现</title>
+<link>https://xz.aliyun.com/news/93489</link>
+<guid isPermaLink="false">ee6b72e8a480763b</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;94&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93489"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;94&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93489"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>白盒审计Agent Reward Hacking误报分析与XSS验证器设计</title>
+<link>https://xz.aliyun.com/news/93488</link>
+<guid isPermaLink="false">8ab10eed24e893ff</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;95&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93488"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;95&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93488"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-40281 Gotenberg ExifTool 参数注入漏洞复现与代码审计</title>
+<link>https://xz.aliyun.com/news/93482</link>
+<guid isPermaLink="false">df9b6531d14ec8bb</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;96&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93482"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;96&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93482"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于 FRP 二级代理的三网段靶场内网渗透实战</title>
+<link>https://xz.aliyun.com/news/93479</link>
+<guid isPermaLink="false">748f1a40d393672d</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;97&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93479"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;97&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93479"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>分析ClickHouse CVE-2026-116366未认证栈溢出漏洞的源码比对与PoC构造方法</title>
+<link>https://xz.aliyun.com/news/93477</link>
+<guid isPermaLink="false">0f95d7b0b46a5517</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93477"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93477"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>基于困惑度检测与流式安全探针的 BabelTele 巴别语越狱防御实现</title>
+<link>https://xz.aliyun.com/news/93462</link>
+<guid isPermaLink="false">189da7cef09d5bd3</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;99&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93462"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;99&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93462"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-120201 Jpom 认证绕过与命令执行漏洞全链路分析</title>
+<link>https://xz.aliyun.com/news/93469</link>
+<guid isPermaLink="false">d3c5ab83d338ff99</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93469"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93469"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>加解密流量测试：Galaxy 插件四阶段 Hook 源码剖析与实战</title>
+<link>https://xz.aliyun.com/news/93457</link>
+<guid isPermaLink="false">1bea529dbe79ba78</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93457"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93457"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ELF DT_RELR 压缩重定位导致 objdump 审计盲区分析与绕过</title>
+<link>https://xz.aliyun.com/news/93459</link>
+<guid isPermaLink="false">eb5c2edbbfb02a3f</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93459"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93459"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-129289 PHP-FPM FastCGI 连接复用请求走私漏洞分析与复现</title>
+<link>https://xz.aliyun.com/news/93458</link>
+<guid isPermaLink="false">f014fe2208f8b340</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93458"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93458"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Pinwhy：面向安全场景的 Agent 本地记录与可视化工作台</title>
+<link>https://xz.aliyun.com/news/93456</link>
+<guid isPermaLink="false">43c5aa8b0f2fa5e7</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93456"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93456"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>阿里云智能招聘云产品安全保障专家</title>
+<link>https://xz.aliyun.com/news/93452</link>
+<guid isPermaLink="false">6c8b20df55811e0c</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;97&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93452"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;97&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93452"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>蓝队防御 AI Agent 任务链攻击的 WAF 检测错位分析与会话级评分方案</title>
+<link>https://xz.aliyun.com/news/93415</link>
+<guid isPermaLink="false">1d28b1edac0a09af</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;90&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93415"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;90&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93415"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Dagu 未授权远程命令执行（CVE-2026-126752）复现与代码审计</title>
+<link>https://xz.aliyun.com/news/93419</link>
+<guid isPermaLink="false">f96066a7a430cf59</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;91&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93419"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;91&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93419"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-123545 OpenAM OAuth 2.0 设备授权流程 CSRF 漏洞代码审计分析</title>
+<link>https://xz.aliyun.com/news/93445</link>
+<guid isPermaLink="false">78a4bb6f911d6404</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93445"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93445"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Microsoft Entra Agent ID 凭据注入与钓鱼攻击链分析及检测</title>
+<link>https://xz.aliyun.com/news/93443</link>
+<guid isPermaLink="false">23b98f92c88bcffe</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;99&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93443"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;99&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93443"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>京华杯决赛部分题目详细wp</title>
+<link>https://xz.aliyun.com/news/93440</link>
+<guid isPermaLink="false">662e1e34a24cf381</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93440"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93440"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>自部署 Ollama 流式响应包长侧信道攻击实测与缓解方案评估</title>
+<link>https://xz.aliyun.com/news/93435</link>
+<guid isPermaLink="false">476e654d350748a3</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93435"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93435"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>2026山城杯CTF WP</title>
+<link>https://xz.aliyun.com/news/93432</link>
+<guid isPermaLink="false">a47d548a9519656e</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93432"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93432"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>破解apbq-rsa系列CTF题目</title>
+<link>https://xz.aliyun.com/news/93418</link>
+<guid isPermaLink="false">b39887e6c3c42900</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;97&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93418"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;97&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93418"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2025-64111 Gogs 符号链接绕过漏洞代码审计与两阶段 RCE 复现</title>
+<link>https://xz.aliyun.com/news/93420</link>
+<guid isPermaLink="false">021cee5fe894bea0</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93420"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;98&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93420"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI 脏数据批量提交和修改行为下的应急响应复盘</title>
+<link>https://xz.aliyun.com/news/93417</link>
+<guid isPermaLink="false">c1ef3332a9576b96</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;99&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93417"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;99&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93417"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>利用SIP MESSAGE触发FreeSWITCH CVE-2026-116779远程命令执行漏洞复现与分析</title>
+<link>https://xz.aliyun.com/news/93416</link>
+<guid isPermaLink="false">73812ba634721bf1</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93416"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;100&lt;/p&gt; &lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93416"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-123007NGINX2Root远程命令执行漏洞</title>
+<link>https://xz.aliyun.com/news/93414</link>
+<guid isPermaLink="false">0f8e3a396d73e17c</guid>
+<pubDate>Sun, 13 Dec 2026 14:02:34 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93414"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://xz.aliyun.com/news/93414"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+</channel>
+</rss>
