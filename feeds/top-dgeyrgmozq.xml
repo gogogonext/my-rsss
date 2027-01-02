@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>CSDN博客 · 综合热榜</title>
+<link>https://gogogonext.github.io/my-rsss/feeds/top-dgeyrgmozq.xml</link>
+<description>CSDN博客 · 综合热榜</description>
+<language>zh-cn</language>
+<lastBuildDate>Sat, 02 Jan 2027 08:58:40 +0000</lastBuildDate>
+<ttl>10</ttl>
+<atom:link href="https://gogogonext.github.io/my-rsss/feeds/top-dgeyrgmozq.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>本地大模型原理与源码-BM25 推导：从 TF-IDF 到 Lucene 的 idf 与长度归一化</title>
+<link>https://blog.csdn.net/xiaofeng10330111/article/details/173106363</link>
+<guid isPermaLink="false">2ebea153a2ec69e9</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;6502&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/xiaofeng10330111/article/details/173106363"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;6502&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/xiaofeng10330111/article/details/173106363"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI 写的代码测试全通过，为什么上线后还会出错？用独立测试集复现 5 类问题</title>
+<link>https://blog.csdn.net/2403_86779341/article/details/173379111</link>
+<guid isPermaLink="false">7507eed91dee64c2</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;6391&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2403_86779341/article/details/173379111"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;6391&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2403_86779341/article/details/173379111"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>在鸿蒙 PC 上写一个手机形态的 Qt 音乐播放器：QML + C++ + ArkTS 的一次完整实践</title>
+<link>https://blog.csdn.net/qq8864/article/details/173406396</link>
+<guid isPermaLink="false">aee835ea383029e2</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;22&lt;/p&gt; &lt;p&gt;6375&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq8864/article/details/173406396"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;22&lt;/p&gt; &lt;p&gt;6375&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq8864/article/details/173406396"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>C#实现凹坑划痕提取：用形态学操作实现产线零件缺陷检测</title>
+<link>https://blog.csdn.net/xianzuzhicai/article/details/172931780</link>
+<guid isPermaLink="false">00f03cf72a23aa5a</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;27&lt;/p&gt; &lt;p&gt;5319&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/xianzuzhicai/article/details/172931780"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;27&lt;/p&gt; &lt;p&gt;5319&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/xianzuzhicai/article/details/172931780"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>实时计算平台性能与选型对比：Flink 原生自建、云厂商托管与可视化平台三条技术路线解析</title>
+<link>https://blog.csdn.net/yuanziok/article/details/173296074</link>
+<guid isPermaLink="false">cc665fd48bc3ab21</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;29&lt;/p&gt; &lt;p&gt;4443&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/yuanziok/article/details/173296074"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;29&lt;/p&gt; &lt;p&gt;4443&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/yuanziok/article/details/173296074"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>迈向智能体机器人技术：针对机器人智能体驾驭设计的大规模研究</title>
+<link>https://blog.csdn.net/yorkhunter/article/details/173215343</link>
+<guid isPermaLink="false">ed090319a1380cd0</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;34&lt;/p&gt; &lt;p&gt;3744&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/yorkhunter/article/details/173215343"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;34&lt;/p&gt; &lt;p&gt;3744&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/yorkhunter/article/details/173215343"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Spring Boot 与 PostgreSQL 时区处理</title>
+<link>https://blog.csdn.net/CSDN_GIA/article/details/173375374</link>
+<guid isPermaLink="false">036f86092aaa5143</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;36&lt;/p&gt; &lt;p&gt;3554&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/CSDN_GIA/article/details/173375374"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;36&lt;/p&gt; &lt;p&gt;3554&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/CSDN_GIA/article/details/173375374"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DM1-Flash 如何关上抽屉？从一句指令到双臂的 50 步动作</title>
+<link>https://blog.csdn.net/lovely_yoshino/article/details/173245760</link>
+<guid isPermaLink="false">5291f8a4563036f1</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;3425&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lovely_yoshino/article/details/173245760"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;3425&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lovely_yoshino/article/details/173245760"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>OpenHarmony 7.0 源码走读 91｜LiteOS-A：鸿蒙小内核与用户态怎么协作</title>
+<link>https://blog.csdn.net/jansin_love/article/details/173368254</link>
+<guid isPermaLink="false">fec2fa65524b4b28</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;2971&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/jansin_love/article/details/173368254"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;2971&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/jansin_love/article/details/173368254"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【C++ 基于微服务的即时通讯系统】消息转发子服务编译与联调测试：从编译脚本到 RabbitMQ 验证</title>
+<link>https://blog.csdn.net/2503_91389547/article/details/173377999</link>
+<guid isPermaLink="false">0f05b32c9bc4f64c</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;2914&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2503_91389547/article/details/173377999"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;2914&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2503_91389547/article/details/173377999"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>钢铁厂高炉区域 AR 点检系统落地架构与实施路径</title>
+<link>https://blog.csdn.net/2601_96622792/article/details/173344507</link>
+<guid isPermaLink="false">83aabcba397cec6c</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;2829&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2601_96622792/article/details/173344507"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;2829&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2601_96622792/article/details/173344507"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>2027年开源计划 birdTalk Server2.0 + PC端 [FLAG]</title>
+<link>https://blog.csdn.net/robinfoxnan/article/details/173240923</link>
+<guid isPermaLink="false">9d24bea333abc964</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;2676&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/robinfoxnan/article/details/173240923"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;2676&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/robinfoxnan/article/details/173240923"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>WorkBuddy内核我全部用python重写 并 写了仿web版界面、真的内核提取OK,API加密直通</title>
+<link>https://blog.csdn.net/chenhao0568/article/details/173343177</link>
+<guid isPermaLink="false">4dd4ded2d4f3b19f</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:40 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;2645&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/chenhao0568/article/details/173343177"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;2645&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/chenhao0568/article/details/173343177"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>K8s 内部调用偶发卡顿 5 秒：CoreDNS 解析放大与 4 道防线</title>
+<link>https://blog.csdn.net/2501_92769340/article/details/173345545</link>
+<guid isPermaLink="false">2bf999bd3e78e24b</guid>
+<pubDate>Sat, 02 Jan 2027 01:54:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;21&lt;/p&gt; &lt;p&gt;6389&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2501_92769340/article/details/173345545"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;21&lt;/p&gt; &lt;p&gt;6389&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2501_92769340/article/details/173345545"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>InfluxDB 迁移 DolphinDB 实战：查询、看板、告警与应用代码改写指南</title>
+<link>https://blog.csdn.net/user340/article/details/173342947</link>
+<guid isPermaLink="false">20fcadcc2807062e</guid>
+<pubDate>Sat, 02 Jan 2027 01:54:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;38&lt;/p&gt; &lt;p&gt;3259&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/user340/article/details/173342947"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;38&lt;/p&gt; &lt;p&gt;3259&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/user340/article/details/173342947"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>花雕动手做｜智能家居中控面板 10 种创意形态：环境感知、柔性结构到多模态交互</title>
+<link>https://blog.csdn.net/weixin_41659040/article/details/173232832</link>
+<guid isPermaLink="false">8486a6cf9bff88d8</guid>
+<pubDate>Sat, 02 Jan 2027 01:54:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;2974&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_41659040/article/details/173232832"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;2974&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_41659040/article/details/173232832"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>动工具电池包连接器替代方案：森康达 SCT 系列对标选型与验证要点</title>
+<link>https://blog.csdn.net/2601_95952937/article/details/173340458</link>
+<guid isPermaLink="false">f2a85dd66cf1f60e</guid>
+<pubDate>Sat, 02 Jan 2027 01:54:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;40&lt;/p&gt; &lt;p&gt;3035&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2601_95952937/article/details/173340458"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;40&lt;/p&gt; &lt;p&gt;3035&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2601_95952937/article/details/173340458"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【C++ 基于微服务的即时通讯系统】消息转发子服务实现（二）：核心业务接口落地与 MQ 投递链路打通</title>
+<link>https://blog.csdn.net/2503_91389547/article/details/173377927</link>
+<guid isPermaLink="false">9c8df5f564dc1cf1</guid>
+<pubDate>Sat, 02 Jan 2027 01:54:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;3055&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2503_91389547/article/details/173377927"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;3055&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2503_91389547/article/details/173377927"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>2026年12月个人工作生活总结</title>
+<link>https://blog.csdn.net/subfate/article/details/173344755</link>
+<guid isPermaLink="false">3a643c48cbff9f00</guid>
+<pubDate>Sat, 02 Jan 2027 01:54:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;2643&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/subfate/article/details/173344755"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;2643&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/subfate/article/details/173344755"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>每日一Go·MySQL-46、分布式ID生成方案</title>
+<link>https://blog.csdn.net/simpleiseasy/article/details/173290382</link>
+<guid isPermaLink="false">06dbd8d8c98da0ca</guid>
+<pubDate>Sat, 02 Jan 2027 01:54:03 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;2477&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/simpleiseasy/article/details/173290382"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;2477&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/simpleiseasy/article/details/173290382"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>从0实现基于LLM的微服务智能数据处理平台(17) 网关子服务（上）——从零搭建微服务统一入口</title>
+<link>https://blog.csdn.net/Face_FeaR/article/details/173377746</link>
+<guid isPermaLink="false">9c8ffcf97f7698c6</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;1.2万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Face_FeaR/article/details/173377746"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;1.2万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Face_FeaR/article/details/173377746"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>启元 Q1 视觉追踪实战：用 MuJoCo 和 OpenCV 让右手跟上移动的红球</title>
+<link>https://blog.csdn.net/lrq13965748542/article/details/173337217</link>
+<guid isPermaLink="false">396d1d96afbe13a1</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;8814&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lrq13965748542/article/details/173337217"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;8814&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lrq13965748542/article/details/173337217"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>鸿蒙模拟器安卓版Droidmony：骁龙手机免刷机运行HarmonyOS 7教程</title>
+<link>https://blog.csdn.net/heikejiruanjian/article/details/173293535</link>
+<guid isPermaLink="false">3569025c1652a103</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;3156&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/heikejiruanjian/article/details/173293535"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;3156&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/heikejiruanjian/article/details/173293535"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Web 组态趋势图表深度实践：基于 BY 组态实现实时与历史时序数据可视化</title>
+<link>https://blog.csdn.net/bxds123/article/details/173344036</link>
+<guid isPermaLink="false">99fd187e65db1834</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;33&lt;/p&gt; &lt;p&gt;3772&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/bxds123/article/details/173344036"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;33&lt;/p&gt; &lt;p&gt;3772&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/bxds123/article/details/173344036"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【RSI】GEPA:通过反思与Pareto搜索，实现Agent Prompt自进化</title>
+<link>https://blog.csdn.net/qq_35812205/article/details/173203286</link>
+<guid isPermaLink="false">ed4c8a18370b8e96</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;7938&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_35812205/article/details/173203286"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;7938&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_35812205/article/details/173203286"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>什么时候不该用 Operator 接管有状态中间件？StatefulSet 故障切换与 PVC 清理的 5 条判断清单</title>
+<link>https://blog.csdn.net/yweng18/article/details/173376543</link>
+<guid isPermaLink="false">448362e431dfd5c7</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;24&lt;/p&gt; &lt;p&gt;5802&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/yweng18/article/details/173376543"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;24&lt;/p&gt; &lt;p&gt;5802&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/yweng18/article/details/173376543"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Windows/macOS 桌面端剪贴板图片粘贴排坑：DIB 位图、CF_HDROP 与 WebView 拖拽统一接入</title>
+<link>https://blog.csdn.net/qq_26525215/article/details/173344675</link>
+<guid isPermaLink="false">8cae9841757e5f12</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;2977&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_26525215/article/details/173344675"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;2977&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_26525215/article/details/173344675"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【CSDN年度征文】回望我的2026</title>
+<link>https://blog.csdn.net/liu_chen_yang/article/details/173377340</link>
+<guid isPermaLink="false">b2bb9bbc68380991</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;25&lt;/p&gt; &lt;p&gt;5729&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/liu_chen_yang/article/details/173377340"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;25&lt;/p&gt; &lt;p&gt;5729&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/liu_chen_yang/article/details/173377340"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SpringBoot源码-Web请求链路（四）:Filter、Interceptor、AOP 执行顺序</title>
+<link>https://blog.csdn.net/weijiuzhu007/article/details/173330916</link>
+<guid isPermaLink="false">7a448e2e7e098712</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;2892&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weijiuzhu007/article/details/173330916"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;2892&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weijiuzhu007/article/details/173330916"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DeepSeek总结的通过 Apache Superset 使用 MonetDB：一个开源商业智能工具包</title>
+<link>https://blog.csdn.net/l1t/article/details/173298118</link>
+<guid isPermaLink="false">91e20483245ec98f</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;3954&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/l1t/article/details/173298118"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;3954&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/l1t/article/details/173298118"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI破密倒计时：企业向后量子密码迁移的破局之道（附Entrust与SSH双方案解析）</title>
+<link>https://blog.csdn.net/weixin_51025220/article/details/173292286</link>
+<guid isPermaLink="false">135f83decc1ce390</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;2588&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_51025220/article/details/173292286"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;2588&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_51025220/article/details/173292286"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>鸿蒙 PC 的 React Native 备品表，图片加载失败后怎样单独重试</title>
+<link>https://blog.csdn.net/qq_62137143/article/details/173342296</link>
+<guid isPermaLink="false">89cad95ffaefc6f6</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;2510&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_62137143/article/details/173342296"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;2510&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_62137143/article/details/173342296"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>国产 Maven 私服推荐：Gitee Repo 与 Nexus 的选型对比与落地路径</title>
+<link>https://blog.csdn.net/qq_26761289/article/details/173294538</link>
+<guid isPermaLink="false">ecf25415384dc44c</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;3039&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_26761289/article/details/173294538"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;3039&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_26761289/article/details/173294538"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>92% 准确率，Cappy Agent 在零售 Benchmark 的测试实践</title>
+<link>https://blog.csdn.net/SelectDB_Fly/article/details/173342567</link>
+<guid isPermaLink="false">3e520c2e733623c6</guid>
+<pubDate>Fri, 01 Jan 2027 20:49:06 +0000</pubDate>
+<description>&lt;p&gt;3031&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/SelectDB_Fly/article/details/173342567"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;3031&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/SelectDB_Fly/article/details/173342567"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>能做检索的 AI 到处都有，能被验证的才是门槛</title>
+<link>https://blog.csdn.net/weixin_62244995/article/details/173153108</link>
+<guid isPermaLink="false">1292e7fc0eedc5b8</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;1.8万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_62244995/article/details/173153108"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;1.8万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_62244995/article/details/173153108"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CLI供事实、AI管编排：远程设备巡检的自动化分工实践（ToDesk CLI）</title>
+<link>https://blog.csdn.net/u014727709/article/details/173374603</link>
+<guid isPermaLink="false">7a60da817bbe3256</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;2.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/u014727709/article/details/173374603"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;2.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/u014727709/article/details/173374603"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ToDesk和UU远程哪个好？鸿蒙_Linux_AI跑任务，远控三场景深度实测</title>
+<link>https://blog.csdn.net/2302_78391795/article/details/173337455</link>
+<guid isPermaLink="false">8cc0480572569656</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;1.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2302_78391795/article/details/173337455"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;1.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2302_78391795/article/details/173337455"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Spring Boot Web：URL 映射与静态资源访问</title>
+<link>https://blog.csdn.net/2401_86112610/article/details/172846947</link>
+<guid isPermaLink="false">cf447a14f29ee6ec</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;9481&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_86112610/article/details/172846947"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;9481&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_86112610/article/details/172846947"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Spring Boot 3.5 结构化日志与任务装饰器：那些“小特性“带来的运维质变</title>
+<link>https://blog.csdn.net/vipxieliang/article/details/173284605</link>
+<guid isPermaLink="false">e18f1d26819eab82</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;1.1万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/vipxieliang/article/details/173284605"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;1.1万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/vipxieliang/article/details/173284605"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Spark 与 Hive 集成：元数据共享与兼容性问题深度解析与实战避坑指南</title>
+<link>https://blog.csdn.net/qq_41840843/article/details/173367223</link>
+<guid isPermaLink="false">6739987151f6437b</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;7345&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_41840843/article/details/173367223"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;7345&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_41840843/article/details/173367223"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>想进入人工智能行业，可以考哪些专业技能认证？</title>
+<link>https://blog.csdn.net/2508_93342305/article/details/173344593</link>
+<guid isPermaLink="false">dd5a14281f013a61</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;7430&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2508_93342305/article/details/173344593"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;7430&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2508_93342305/article/details/173344593"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>OpenAI 连环暴击后，通用大模型会吃掉具身智能吗？一边集体失眠，一边狂奔落地</title>
+<link>https://blog.csdn.net/tangxiaoyin/article/details/173339985</link>
+<guid isPermaLink="false">72f7d7a81578251e</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;9124&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/tangxiaoyin/article/details/173339985"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;9124&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/tangxiaoyin/article/details/173339985"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>1、数据库/向量数据库</title>
+<link>https://blog.csdn.net/weixin_44986037/article/details/173301188</link>
+<guid isPermaLink="false">0cceff7f4cbc2a8e</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;31&lt;/p&gt; &lt;p&gt;4156&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_44986037/article/details/173301188"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;31&lt;/p&gt; &lt;p&gt;4156&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_44986037/article/details/173301188"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SSM框架(Spring+SpringMVC+Maven高级+SpringBoot+MyBatisPlus)</title>
+<link>https://blog.csdn.net/qq_45152970/article/details/172744508</link>
+<guid isPermaLink="false">870d4291aa2f38b4</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;6011&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_45152970/article/details/172744508"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;6011&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_45152970/article/details/172744508"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Java 17 升 Java 21：Spring Boot 2.7 到 3.2 的迁移断点</title>
+<link>https://blog.csdn.net/u012181857/article/details/173054186</link>
+<guid isPermaLink="false">adc10cfe587301dd</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;28&lt;/p&gt; &lt;p&gt;4743&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/u012181857/article/details/173054186"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;28&lt;/p&gt; &lt;p&gt;4743&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/u012181857/article/details/173054186"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>2027 国产时序数据库选型：分三类对比，DolphinDB 拆解</title>
+<link>https://blog.csdn.net/2401_85686768/article/details/173375262</link>
+<guid isPermaLink="false">34c2fa52c8deba6b</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;7183&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_85686768/article/details/173375262"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;7183&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_85686768/article/details/173375262"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>大模型结构化输出全解析</title>
+<link>https://blog.csdn.net/2503_92624912/article/details/173343169</link>
+<guid isPermaLink="false">cc0c3182fe36b3dd</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;4020&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2503_92624912/article/details/173343169"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;4020&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2503_92624912/article/details/173343169"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>微信小程序 view 组件详解：属性、布局能力与实战案例</title>
+<link>https://blog.csdn.net/2501_94660483/article/details/173301835</link>
+<guid isPermaLink="false">0b8867e3edd1ca09</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;3779&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2501_94660483/article/details/173301835"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;3779&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2501_94660483/article/details/173301835"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Android实战进阶 - 自定义RulerView卷尺控件，搞定收益目标选择</title>
+<link>https://blog.csdn.net/qq_20451879/article/details/173248546</link>
+<guid isPermaLink="false">2034040215d0479e</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;3050&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_20451879/article/details/173248546"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;39&lt;/p&gt; &lt;p&gt;3050&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_20451879/article/details/173248546"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Linux 进程信号</title>
+<link>https://blog.csdn.net/2401_87570983/article/details/173103691</link>
+<guid isPermaLink="false">983a4b8fe5f8a452</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;5477&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_87570983/article/details/173103691"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;32&lt;/p&gt; &lt;p&gt;5477&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_87570983/article/details/173103691"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>2027 时序数据库选型：先看五个变化，DolphinDB 拆解</title>
+<link>https://blog.csdn.net/2401_85083137/article/details/173375274</link>
+<guid isPermaLink="false">829749a422cb3c67</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;6449&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_85083137/article/details/173375274"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;6449&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_85083137/article/details/173375274"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SaaS、自研还是私有化源码交付怎么选？4 本账算清（附 Spring Boot 验收清单）</title>
+<link>https://blog.csdn.net/Roinli/article/details/173304286</link>
+<guid isPermaLink="false">b56ce2105faedd87</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;2781&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Roinli/article/details/173304286"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;2781&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Roinli/article/details/173304286"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>软件系统架构评估方法及其应用</title>
+<link>https://blog.csdn.net/ai_coder_ai/article/details/173338867</link>
+<guid isPermaLink="false">d6fa17df3deff82a</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;46&lt;/p&gt; &lt;p&gt;2611&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/ai_coder_ai/article/details/173338867"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;46&lt;/p&gt; &lt;p&gt;2611&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/ai_coder_ai/article/details/173338867"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>C# 结构体与类，核心区别与选型避坑</title>
+<link>https://blog.csdn.net/B0Bo0601/article/details/173200547</link>
+<guid isPermaLink="false">824eff0ae74e1c14</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;3192&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/B0Bo0601/article/details/173200547"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;3192&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/B0Bo0601/article/details/173200547"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【实时数字人】一张 RTX 5090 如何切换 Vidu S3 和商汤 SenseNova-Realita？</title>
+<link>https://blog.csdn.net/weixin_48007632/article/details/173375428</link>
+<guid isPermaLink="false">d791ec0d7631b324</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;26&lt;/p&gt; &lt;p&gt;5656&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_48007632/article/details/173375428"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;26&lt;/p&gt; &lt;p&gt;5656&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_48007632/article/details/173375428"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Python 实战：基于 OpenAI SDK 实现 GPT、Claude、Gemini、DeepSeek 多模型统一接入与故障自动降级</title>
+<link>https://blog.csdn.net/m0_71858447/article/details/173294157</link>
+<guid isPermaLink="false">5b58498e01064222</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;2358&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/m0_71858447/article/details/173294157"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;2358&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/m0_71858447/article/details/173294157"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Zed Markdown 一款基于 Rust GPUI 的极速编辑器</title>
+<link>https://blog.csdn.net/bluishglc/article/details/173288841</link>
+<guid isPermaLink="false">7b2d726f8e056bb8</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;3960&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/bluishglc/article/details/173288841"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;3960&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/bluishglc/article/details/173288841"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>钉钉机器人开发：从 Webhook 到 Stream 双向通信</title>
+<link>https://blog.csdn.net/2403_87740391/article/details/173345364</link>
+<guid isPermaLink="false">c6df00113f4d40bf</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;3950&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2403_87740391/article/details/173345364"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;3950&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2403_87740391/article/details/173345364"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>甲骨文向博通借款157亿美元买下OpenAI定制芯片，2630亿美元表外租约再添新杠杆</title>
+<link>https://blog.csdn.net/math_bearrr/article/details/173344778</link>
+<guid isPermaLink="false">d41f284c6e287ec3</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;3908&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/math_bearrr/article/details/173344778"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;3908&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/math_bearrr/article/details/173344778"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GitHub 今日仓库推荐：Horizon 怎样分别整理技术新闻和工程博客</title>
+<link>https://blog.csdn.net/qq_14965807/article/details/173341213</link>
+<guid isPermaLink="false">962a08a2a6969c74</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;3317&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_14965807/article/details/173341213"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;3317&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_14965807/article/details/173341213"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>贴一段 MySQL 建表 DDL 自动推断外键并切出陈氏 E-R 图：新版图搭子画布与多工具互通实测</title>
+<link>https://blog.csdn.net/dianleai/article/details/173291269</link>
+<guid isPermaLink="false">fb16082581302fb8</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;3817&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/dianleai/article/details/173291269"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;3817&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/dianleai/article/details/173291269"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>阿里云k8s集群pod删除一个还原一个</title>
+<link>https://blog.csdn.net/nbspzs/article/details/173337529</link>
+<guid isPermaLink="false">57c7f8f8365aa692</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;3814&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/nbspzs/article/details/173337529"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;3814&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/nbspzs/article/details/173337529"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>零信任架构实战：基于海宇新能源改表电池报告构建自动化车队三电巡检网关</title>
+<link>https://blog.csdn.net/haiyufuwu/article/details/173328514</link>
+<guid isPermaLink="false">0623a769c9c5d7b0</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;3753&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/haiyufuwu/article/details/173328514"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;3753&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/haiyufuwu/article/details/173328514"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Realtek 音频管理器怎么开？避坑指南</title>
+<link>https://blog.csdn.net/2205_76017107/article/details/173342801</link>
+<guid isPermaLink="false">7c3c5466ea9ca42d</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;3648&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2205_76017107/article/details/173342801"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;3648&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2205_76017107/article/details/173342801"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GitHub 热榜项目：日榜（2026-12-30）</title>
+<link>https://blog.csdn.net/u130130/article/details/173290244</link>
+<guid isPermaLink="false">7c6acdc73553d0a6</guid>
+<pubDate>Fri, 01 Jan 2027 12:58:47 +0000</pubDate>
+<description>&lt;p&gt;3447&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/u130130/article/details/173290244"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;3447&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/u130130/article/details/173290244"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>机器学习（09）：概率论、参数估计与决策理论</title>
+<link>https://blog.csdn.net/2401_83830408/article/details/173342273</link>
+<guid isPermaLink="false">65ef8085709b88c9</guid>
+<pubDate>Fri, 01 Jan 2027 04:02:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;1.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_83830408/article/details/173342273"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;1.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_83830408/article/details/173342273"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Hive 文件格式对决:TextFile、ORC 与 Parquet：从存储效率、查询性能到压缩能力的全维度实战对比</title>
+<link>https://blog.csdn.net/qq_41840843/article/details/173329359</link>
+<guid isPermaLink="false">d24172216e1f9d49</guid>
+<pubDate>Fri, 01 Jan 2027 04:02:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;6176&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_41840843/article/details/173329359"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;6176&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_41840843/article/details/173329359"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>LabVIEW 项目移到另一台电脑：Zip、源码发行包和存旧版本</title>
+<link>https://blog.csdn.net/bjcyck/article/details/173281743</link>
+<guid isPermaLink="false">f948f1b5662e0512</guid>
+<pubDate>Fri, 01 Jan 2027 04:02:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;22&lt;/p&gt; &lt;p&gt;4837&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/bjcyck/article/details/173281743"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;22&lt;/p&gt; &lt;p&gt;4837&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/bjcyck/article/details/173281743"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>从2026看2027前端发展趋势</title>
+<link>https://blog.csdn.net/weixin_40017641/article/details/173342951</link>
+<guid isPermaLink="false">623a0b9f59996d00</guid>
+<pubDate>Fri, 01 Jan 2027 04:02:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;4944&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_40017641/article/details/173342951"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;4944&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_40017641/article/details/173342951"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>agno v3.3.7 发布：网站知识库接入、工具进度流、粘性回退模型与全链路稳定性升级</title>
+<link>https://blog.csdn.net/weixin_48502062/article/details/173344003</link>
+<guid isPermaLink="false">eba5eea743c841e1</guid>
+<pubDate>Fri, 01 Jan 2027 04:02:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;2079&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_48502062/article/details/173344003"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;2079&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_48502062/article/details/173344003"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>eBPF 云原生实战：可观测性、网络与安全的统一数据面</title>
+<link>https://blog.csdn.net/vipxieliang/article/details/173338878</link>
+<guid isPermaLink="false">88b97ed82619f53d</guid>
+<pubDate>Thu, 31 Dec 2026 23:23:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;1.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/vipxieliang/article/details/173338878"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;1.4万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/vipxieliang/article/details/173338878"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>《FDE 45讲：企业AI应用开发与交付实战》15 - Prompt Engineering：企业级提示词设计与优化</title>
+<link>https://blog.csdn.net/IT_ORACLE/article/details/172428687</link>
+<guid isPermaLink="false">2f9776f969a82980</guid>
+<pubDate>Thu, 31 Dec 2026 23:23:57 +0000</pubDate>
+<description>&lt;p&gt;2572&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/IT_ORACLE/article/details/172428687"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;2572&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/IT_ORACLE/article/details/172428687"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>未来之窗生命7-DevOps多协议自动检测反馈-东方仙盟</title>
+<link>https://blog.csdn.net/cybersnow/article/details/173301689</link>
+<guid isPermaLink="false">373c9c00de84b9b7</guid>
+<pubDate>Thu, 31 Dec 2026 23:23:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;2039&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/cybersnow/article/details/173301689"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;2039&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/cybersnow/article/details/173301689"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>服务韧性实战：超时、重试、熔断、降级与隔离</title>
+<link>https://blog.csdn.net/m0_62221377/article/details/173296690</link>
+<guid isPermaLink="false">939c8b2cba4320a8</guid>
+<pubDate>Thu, 31 Dec 2026 23:23:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;1843&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/m0_62221377/article/details/173296690"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;1843&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/m0_62221377/article/details/173296690"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>hive/spark任务优化心得</title>
+<link>https://blog.csdn.net/weixin_45746689/article/details/173292889</link>
+<guid isPermaLink="false">6c63aeb84d3f4106</guid>
+<pubDate>Thu, 31 Dec 2026 23:23:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;1980&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_45746689/article/details/173292889"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;44&lt;/p&gt; &lt;p&gt;1980&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_45746689/article/details/173292889"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>腾讯混元 Hypa 用编程 Agent 控机器人之后：把 Claude Code/Codex 框架接上真机，先过安全包络、观测时效、动作看门狗、外部完工核验与虚实灰度五道闸门</title>
+<link>https://blog.csdn.net/qq_29737119/article/details/173281338</link>
+<guid isPermaLink="false">e1a511e41cb2877f</guid>
+<pubDate>Thu, 31 Dec 2026 23:23:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;1755&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_29737119/article/details/173281338"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;1755&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_29737119/article/details/173281338"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>面板可视化：Grafana 接 DolphinDB：数据源配置与看板设计</title>
+<link>https://blog.csdn.net/sinat_41617212/article/details/173205429</link>
+<guid isPermaLink="false">4468d753c4db87d0</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;7877&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/sinat_41617212/article/details/173205429"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;7877&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/sinat_41617212/article/details/173205429"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【2026鸿蒙创新实践实录】HarmonyOS新特性开发影随人动实战：从拍糊二十七张到端侧追焦稳定落地</title>
+<link>https://blog.csdn.net/ailuloo/article/details/173295165</link>
+<guid isPermaLink="false">31eeddef5c0c293a</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;4317&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/ailuloo/article/details/173295165"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;4317&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/ailuloo/article/details/173295165"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Qt 坐标系与控件移动实战：geometry、frameGeometry 一次讲清</title>
+<link>https://blog.csdn.net/2603_95728536/article/details/173287284</link>
+<guid isPermaLink="false">b4a571917e01fa15</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;29&lt;/p&gt; &lt;p&gt;2489&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2603_95728536/article/details/173287284"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;29&lt;/p&gt; &lt;p&gt;2489&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2603_95728536/article/details/173287284"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DolphinDB 应用集成实战：会话连接、批量写入与订阅消费</title>
+<link>https://blog.csdn.net/Rqaqedamancy/article/details/173342243</link>
+<guid isPermaLink="false">8f11bde0683f008d</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;3692&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Rqaqedamancy/article/details/173342243"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;3692&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Rqaqedamancy/article/details/173342243"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>大文件上传，要不要经过业务服务器？Spring Boot 转发与 S3 直传的两条路线</title>
+<link>https://blog.csdn.net/ruoyioffice/article/details/173103807</link>
+<guid isPermaLink="false">b98e9cb753853836</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;27&lt;/p&gt; &lt;p&gt;3003&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/ruoyioffice/article/details/173103807"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;27&lt;/p&gt; &lt;p&gt;3003&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/ruoyioffice/article/details/173103807"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>灵点雷达：基于 Elasticsearch 9.4 的中文热点聚合与追踪 Agent</title>
+<link>https://blog.csdn.net/UbuntuTouch/article/details/173344470</link>
+<guid isPermaLink="false">39a66de89c257593</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;2389&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/UbuntuTouch/article/details/173344470"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;2389&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/UbuntuTouch/article/details/173344470"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>从0到1在鸿蒙PC 上做数独格 SudokuGrid，修 ArkUI 布局并完成真机验证</title>
+<link>https://blog.csdn.net/mrdeam/article/details/173301151</link>
+<guid isPermaLink="false">385e09aa56c899e7</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;1.5万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/mrdeam/article/details/173301151"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;1.5万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/mrdeam/article/details/173301151"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>2026年最后一测~手机接蓝牙键鼠远控电脑，iOS和安卓各跑一遍</title>
+<link>https://blog.csdn.net/lx08113/article/details/173295890</link>
+<guid isPermaLink="false">579a70c5ba4867f4</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;46&lt;/p&gt; &lt;p&gt;2889&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lx08113/article/details/173295890"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;46&lt;/p&gt; &lt;p&gt;2889&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lx08113/article/details/173295890"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MinHook 详解：Windows API Hook 原理、使用方法与 C++ 实战</title>
+<link>https://blog.csdn.net/weixin_42964413/article/details/173295346</link>
+<guid isPermaLink="false">4dcb97eb476711fe</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;2147&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_42964413/article/details/173295346"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;2147&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_42964413/article/details/173295346"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>嵌入式 Linux 开发：如何将 GitHub 开源库移植到自己的开发板？以 WebRTC VAD 为例</title>
+<link>https://blog.csdn.net/shuaib12138/article/details/173292016</link>
+<guid isPermaLink="false">d02608af85804cc7</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;26&lt;/p&gt; &lt;p&gt;6585&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/shuaib12138/article/details/173292016"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;26&lt;/p&gt; &lt;p&gt;6585&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/shuaib12138/article/details/173292016"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GPT-6.3 Astra 降智了？在 Codex 里怎么测、怎么防误改</title>
+<link>https://blog.csdn.net/zxysm/article/details/173295592</link>
+<guid isPermaLink="false">f097f4946f7983f8</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;5752&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/zxysm/article/details/173295592"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;5752&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/zxysm/article/details/173295592"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>集群 Cluster</title>
+<link>https://blog.csdn.net/2401_89019969/article/details/161597950</link>
+<guid isPermaLink="false">3b11558796521e7f</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;2049&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_89019969/article/details/161597950"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;42&lt;/p&gt; &lt;p&gt;2049&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_89019969/article/details/161597950"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>C# .NET 周刊 ｜2026 年 10 月 2 期</title>
+<link>https://blog.csdn.net/qq_27441069/article/details/173246842</link>
+<guid isPermaLink="false">5189ed9113e8692e</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;38&lt;/p&gt; &lt;p&gt;2146&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_27441069/article/details/173246842"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;38&lt;/p&gt; &lt;p&gt;2146&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_27441069/article/details/173246842"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MiniCPM-o 5.5 开源：边看边听边调工具，部署门槛先看清</title>
+<link>https://blog.csdn.net/nndsb/article/details/173283248</link>
+<guid isPermaLink="false">f65e6f395d630c9b</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;1524&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/nndsb/article/details/173283248"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;1524&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/nndsb/article/details/173283248"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>从一句想法到一个网页：拉着 AI 把「请5休15」爆改成全年可用的「岁时假历」，用 EdgeOne Makers 发布上线</title>
+<link>https://blog.csdn.net/2401_86326742/article/details/173302050</link>
+<guid isPermaLink="false">6ae6fb4956cd5f9e</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;9144&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_86326742/article/details/173302050"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;9144&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_86326742/article/details/173302050"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>选 Spring AI 还是AgentScope ？或许搭配使用才是最优解</title>
+<link>https://blog.csdn.net/zhouzhongyan/article/details/173155617</link>
+<guid isPermaLink="false">f00ecbd0039109d0</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;7069&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/zhouzhongyan/article/details/173155617"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;7069&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/zhouzhongyan/article/details/173155617"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【人工智能驱动的电催化研究-25】正则化与偏差—方差权衡</title>
+<link>https://blog.csdn.net/2402_84593233/article/details/173330655</link>
+<guid isPermaLink="false">7f8a88e609e5efa7</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;9526&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2402_84593233/article/details/173330655"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;9526&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2402_84593233/article/details/173330655"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI 治理开始分级，具身模型开始开源</title>
+<link>https://blog.csdn.net/weixin_64304261/article/details/173237595</link>
+<guid isPermaLink="false">5bfbb2e38eaa4bcb</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;7227&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_64304261/article/details/173237595"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;7227&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_64304261/article/details/173237595"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【HRP】规范精讲[2]：采集器四步走——从服务发现到心跳入账的收数之路</title>
+<link>https://blog.csdn.net/weixin_37800531/article/details/173300814</link>
+<guid isPermaLink="false">ccc3df049e5de5c3</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;8979&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_37800531/article/details/173300814"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;8979&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_37800531/article/details/173300814"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CentOS 7部署GitLab CE实战：配置公网克隆地址并验证代码推拉</title>
+<link>https://blog.csdn.net/2301_76297596/article/details/173205168</link>
+<guid isPermaLink="false">ae0b6463b6367e86</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;5662&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2301_76297596/article/details/173205168"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;5662&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2301_76297596/article/details/173205168"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>拆开 GaussDB 的壳——软件体系架构与关键组件全览</title>
+<link>https://blog.csdn.net/GaussDB/article/details/173340318</link>
+<guid isPermaLink="false">b375540c691ef632</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;3379&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/GaussDB/article/details/173340318"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;3379&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/GaussDB/article/details/173340318"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Agent 项目从 0 到 1：需求分析、技术选型与架构设计全流程</title>
+<link>https://blog.csdn.net/sinat_41617212/article/details/173297340</link>
+<guid isPermaLink="false">87cf030d5dd36a92</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;9313&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/sinat_41617212/article/details/173297340"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;9313&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/sinat_41617212/article/details/173297340"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CVE-2026-136270 拆解：一个环境变量穿透 AT_SECURE，glibc 埋了 26 年的 setuid 提权面</title>
+<link>https://blog.csdn.net/2401_86491085/article/details/173294716</link>
+<guid isPermaLink="false">76ecea2d2070cca1</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;2469&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_86491085/article/details/173294716"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;30&lt;/p&gt; &lt;p&gt;2469&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_86491085/article/details/173294716"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>在鸿蒙PC 上手作 SQL 的 SqlCraft 怎么修好 lines 访问器与行号刻度（ArkUI 调试）</title>
+<link>https://blog.csdn.net/weixin_52908342/article/details/173304886</link>
+<guid isPermaLink="false">970e39a980c6486d</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;2959&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_52908342/article/details/173304886"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;41&lt;/p&gt; &lt;p&gt;2959&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_52908342/article/details/173304886"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>定时任务与工作流：schedule、APScheduler 与 Airflow 实战</title>
+<link>https://blog.csdn.net/vipxieliang/article/details/173239201</link>
+<guid isPermaLink="false">4b171927651db977</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;2408&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/vipxieliang/article/details/173239201"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;35&lt;/p&gt; &lt;p&gt;2408&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/vipxieliang/article/details/173239201"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>《具身智能》RUA（Robot-Use Agent）：51 个 GitHub 项目技术对比与复现指南</title>
+<link>https://blog.csdn.net/qq_41204464/article/details/173291583</link>
+<guid isPermaLink="false">7e6adda186e64f1d</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;3035&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_41204464/article/details/173291583"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;3035&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_41204464/article/details/173291583"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>鸿蒙空间音频开发实战：ArkTS能力查询与OHAudioSuite三维渲染</title>
+<link>https://blog.csdn.net/qq_63223749/article/details/173300324</link>
+<guid isPermaLink="false">b01a32aad1307200</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;1973&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_63223749/article/details/173300324"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;45&lt;/p&gt; &lt;p&gt;1973&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_63223749/article/details/173300324"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>具身机器人 Sim-to-Real 视觉解耦</title>
+<link>https://blog.csdn.net/Cat_fish_snow/article/details/173288545</link>
+<guid isPermaLink="false">377dc6dc28014208</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;1576&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Cat_fish_snow/article/details/173288545"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;1576&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/Cat_fish_snow/article/details/173288545"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>云原生镜像构建工具Buildpacks</title>
+<link>https://blog.csdn.net/lonelymanontheway/article/details/173289967</link>
+<guid isPermaLink="false">87a7dc55ba138404</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;1513&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lonelymanontheway/article/details/173289967"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;1513&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lonelymanontheway/article/details/173289967"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Qwen Code 0.35.0 今天发布：60 个新功能，Send now 中途打断 Agent，Swarm 却默认关着</title>
+<link>https://blog.csdn.net/qq_30110433/article/details/173296450</link>
+<guid isPermaLink="false">44e435f7112d9675</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;1556&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_30110433/article/details/173296450"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;49&lt;/p&gt; &lt;p&gt;1556&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_30110433/article/details/173296450"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>WorkBuddy 打通企业微信实操（上篇）：信创电脑怎么装、企微机器人怎么建、连不上怎么查</title>
+<link>https://blog.csdn.net/q82889141/article/details/173333304</link>
+<guid isPermaLink="false">fd5b58cb676aeb7a</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;1846&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/q82889141/article/details/173333304"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;1846&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/q82889141/article/details/173333304"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>gpt-oss-20b vLLM Ubuntu 单卡 24GB/16GB 部署实战：原生 MXFP4 MoE、Harmony 推理等级与离线词表避坑</title>
+<link>https://blog.csdn.net/iduiui997/article/details/173301385</link>
+<guid isPermaLink="false">b6a6e5c56f3c3472</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;8379&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/iduiui997/article/details/173301385"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;8379&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/iduiui997/article/details/173301385"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>KingbaseES 定时任务没跑？DBMS_JOB 配置、BROKEN 与状态排查</title>
+<link>https://blog.csdn.net/augen1355/article/details/173298352</link>
+<guid isPermaLink="false">dfe6b78b74cf8254</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;7205&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/augen1355/article/details/173298352"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;7205&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/augen1355/article/details/173298352"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>LiteLLM曝9.8分SQL注入：36小时遭在野利用与AI网关加固</title>
+<link>https://blog.csdn.net/qq_46987323/article/details/173188530</link>
+<guid isPermaLink="false">749ea59a885bfb8f</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;9800&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_46987323/article/details/173188530"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;9800&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_46987323/article/details/173188530"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>高斯分布：神经网络里那个无处不在的假设</title>
+<link>https://blog.csdn.net/2604_97288100/article/details/173204950</link>
+<guid isPermaLink="false">dba49e72a76eb0d1</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;1.5万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2604_97288100/article/details/173204950"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;1.5万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2604_97288100/article/details/173204950"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>纯 FPGA 的 10G TCP/IP + Windows 网络调试助手</title>
+<link>https://blog.csdn.net/qq_21792169/article/details/173296333</link>
+<guid isPermaLink="false">ab2eb32ba390564b</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;1933&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_21792169/article/details/173296333"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;47&lt;/p&gt; &lt;p&gt;1933&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/qq_21792169/article/details/173296333"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>FPGA跨时钟域（CDC）设计：脉冲丢失原因、Toggle同步与握手同步的Verilog实现</title>
+<link>https://blog.csdn.net/hutx0924/article/details/173186900</link>
+<guid isPermaLink="false">866970d5f969087d</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;1849&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/hutx0924/article/details/173186900"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;37&lt;/p&gt; &lt;p&gt;1849&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/hutx0924/article/details/173186900"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>硬盘被拆走也不怕｜FDE扇区级全盘加密，守住终端数据最后一道门</title>
+<link>https://blog.csdn.net/lygtian/article/details/173234762</link>
+<guid isPermaLink="false">b0bbc00815c5d07a</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;28&lt;/p&gt; &lt;p&gt;2821&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lygtian/article/details/173234762"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;28&lt;/p&gt; &lt;p&gt;2821&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/lygtian/article/details/173234762"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Qwen4-35B-A3B（UD-Q4_K_XL）llama.cpp 部署方案</title>
+<link>https://blog.csdn.net/iiiiii11/article/details/173301724</link>
+<guid isPermaLink="false">f55526a29af5e4e4</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;1764&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/iiiiii11/article/details/173301724"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;43&lt;/p&gt; &lt;p&gt;1764&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/iiiiii11/article/details/173301724"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>巡检机器人物联网卡怎么选？管廊隧道山区变电站的 3 条路</title>
+<link>https://blog.csdn.net/jioteehy/article/details/173252952</link>
+<guid isPermaLink="false">8813a931b87a4e23</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;1449&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/jioteehy/article/details/173252952"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;48&lt;/p&gt; &lt;p&gt;1449&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/jioteehy/article/details/173252952"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>金融系统安全架构设计：业务授权、密码设施与可信恢复验收</title>
+<link>https://blog.csdn.net/king1359874550/article/details/173197988</link>
+<guid isPermaLink="false">f6a84c586cdc0639</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;1448&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/king1359874550/article/details/173197988"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;50&lt;/p&gt; &lt;p&gt;1448&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/king1359874550/article/details/173197988"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>开源工程评测｜Huawei/eSDK_K8S_Plugin：华为存储 Kubernetes CSI 插件 L3 静态取证分析</title>
+<link>https://blog.csdn.net/TunerT_TQ/article/details/173243573</link>
+<guid isPermaLink="false">8be7d5082af23e84</guid>
+<pubDate>Wed, 30 Dec 2026 21:40:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;1.2万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/TunerT_TQ/article/details/173243573"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;1.2万&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/TunerT_TQ/article/details/173243573"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>为什么校对台打开是空白，鸿蒙PC 上修 ProofRead 的 ArkUI 生命周期</title>
+<link>https://blog.csdn.net/weixin_52908342/article/details/173253193</link>
+<guid isPermaLink="false">2352eafe75ed5efa</guid>
+<pubDate>Wed, 30 Dec 2026 21:40:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;4538&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_52908342/article/details/173253193"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;23&lt;/p&gt; &lt;p&gt;4538&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/weixin_52908342/article/details/173253193"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【Python极客项目编程】(在GPU中点燃一束 3D 烟火喷泉:用Python与OpenGL打造实时粒子系统)</title>
+<link>https://blog.csdn.net/2401_87629362/article/details/173196572</link>
+<guid isPermaLink="false">be52ffb8647b44cc</guid>
+<pubDate>Wed, 30 Dec 2026 21:40:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;25&lt;/p&gt; &lt;p&gt;4250&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_87629362/article/details/173196572"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;25&lt;/p&gt; &lt;p&gt;4250&lt;/p&gt; &lt;p&gt;&lt;a href="https://blog.csdn.net/2401_87629362/article/details/173196572"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+</channel>
+</rss>

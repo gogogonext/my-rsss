@@ -1,0 +1,972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>开源中国 · 热门资讯</title>
+<link>https://gogogonext.github.io/my-rsss/feeds/top-ryqoxzzdod.xml</link>
+<description>开源中国 · 热门资讯</description>
+<language>zh-cn</language>
+<lastBuildDate>Sat, 02 Jan 2027 08:58:41 +0000</lastBuildDate>
+<ttl>10</ttl>
+<atom:link href="https://gogogonext.github.io/my-rsss/feeds/top-ryqoxzzdod.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>“安卓跑 iOS”开源项目 iDroid 发布更新，显著提升帧率刷新绘制性能</title>
+<link>https://www.oschina.net/news/504684</link>
+<guid isPermaLink="false">2f7688661b6c1ed6</guid>
+<pubDate>Sat, 02 Jan 2027 08:58:41 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504684"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504684"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Solaris 11.4 将成为唯一获得甲骨文提供更新的版本</title>
+<link>https://www.oschina.net/news/504588/solaris-gets-closer-to-a-final-sunset-as-oracle</link>
+<guid isPermaLink="false">8545da32c0a301e2</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504588/solaris-gets-closer-to-a-final-sunset-as-oracle"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504588/solaris-gets-closer-to-a-final-sunset-as-oracle"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶</title>
+<link>https://www.oschina.net/news/504664/easysearch-3-0-0-release</link>
+<guid isPermaLink="false">5dcf8875abf8363f</guid>
+<pubDate>Thu, 31 Dec 2026 17:48:14 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504664/easysearch-3-0-0-release"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504664/easysearch-3-0-0-release"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>qData 数据中台开源版 v2.0.2 发布：增强 SQL 解析能力，优化脚本执行与 Oracle 元数据采集</title>
+<link>https://www.oschina.net/news/504690</link>
+<guid isPermaLink="false">0794e4b631625b80</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504690"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504690"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AMH 7.4 发布，安全稳定轻量纯净的主机面板</title>
+<link>https://www.oschina.net/news/504686</link>
+<guid isPermaLink="false">42dba80ea6692d3d</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504686"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504686"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>优秀！银河麒麟V11软件供应链安全能力获权威认可</title>
+<link>https://www.oschina.net/news/504683</link>
+<guid isPermaLink="false">e58cde0d3cfe7df4</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504683"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504683"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>开源数据库管理工具CloudDM支持SQL工单支持数据导入、导出和回滚备份</title>
+<link>https://www.oschina.net/news/504678</link>
+<guid isPermaLink="false">d732c51312a3b487</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504678"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504678"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>qData 开源主数据平台（qData-mdm） v1.1.1 发布：升级全流程审批管理，完善主数据治理体系</title>
+<link>https://www.oschina.net/news/504677</link>
+<guid isPermaLink="false">37fc76b1618a8b71</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504677"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504677"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台</title>
+<link>https://www.oschina.net/news/504676</link>
+<guid isPermaLink="false">47117028f84e0b08</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504676"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504676"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>清华 Nature 封面团队孵化企业发布时空稀疏视觉大模型 XeeAGI-Vision，自评开源模型综合第一</title>
+<link>https://www.oschina.net/news/504674</link>
+<guid isPermaLink="false">add9343eb62130f3</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504674"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504674"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>微信开源全模态嵌入模型 WeMM-Embedding-Omni：文本、图像、音频、视频统一编码</title>
+<link>https://www.oschina.net/news/504670</link>
+<guid isPermaLink="false">bdff8c5dc86843f4</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504670"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504670"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Anthropic 承认 Claude 桌面版检测代码越界，已停用 Umber Finch</title>
+<link>https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers</link>
+<guid isPermaLink="false">07b98578488a58c9</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic</title>
+<link>https://www.oschina.net/news/504594/esr-osai-defense</link>
+<guid isPermaLink="false">8803903f7eeffeac</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504594/esr-osai-defense"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504594/esr-osai-defense"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Thinking Machines 发布实时交互平台“Inkling Interaction”</title>
+<link>https://www.oschina.net/news/504529/thinking-machines-inkling-interaction</link>
+<guid isPermaLink="false">cdee67e688f1ef0a</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504529/thinking-machines-inkling-interaction"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504529/thinking-machines-inkling-interaction"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话</title>
+<link>https://www.oschina.net/news/504633</link>
+<guid isPermaLink="false">6c2fdad7f4036261</guid>
+<pubDate>Thu, 31 Dec 2026 09:51:38 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504633"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504633"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞</title>
+<link>https://www.oschina.net/news/504669</link>
+<guid isPermaLink="false">ad99bbfca8c2cfed</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504669"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504669"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Hikyuu 3.0.5 发布，超高速开源量化交易框架</title>
+<link>https://www.oschina.net/news/504668</link>
+<guid isPermaLink="false">599585037542626b</guid>
+<pubDate>Thu, 31 Dec 2026 02:24:02 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504668"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504668"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Goodlink 全新传输协议，叠加 BBR 拥塞控制算法与丢包补偿</title>
+<link>https://www.oschina.net/news/504663</link>
+<guid isPermaLink="false">1ce85358e234ed22</guid>
+<pubDate>Wed, 30 Dec 2026 15:21:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504663"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504663"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>网易有道发布T3PO技术报告，两款实时语音AI模型累计下载突破50万次</title>
+<link>https://www.oschina.net/news/504661</link>
+<guid isPermaLink="false">ed587c76096be3f4</guid>
+<pubDate>Wed, 30 Dec 2026 15:21:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504661"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504661"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>数据库迁移同步工具CloudCanal新版本发布，OceanBase Oracle原生直连CDC</title>
+<link>https://www.oschina.net/news/504649</link>
+<guid isPermaLink="false">c43f486333b30062</guid>
+<pubDate>Wed, 30 Dec 2026 15:21:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504649"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504649"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>JimuBI 积木 BI 2.6.0：一句话生成仪表盘，选张表就能出图</title>
+<link>https://www.oschina.net/news/504648</link>
+<guid isPermaLink="false">000027626620acdb</guid>
+<pubDate>Wed, 30 Dec 2026 15:21:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504648"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504648"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>JimuReport 积木报表 2.6.0：四项功能免费开放，复杂报表从取数到打印更顺手</title>
+<link>https://www.oschina.net/news/504647</link>
+<guid isPermaLink="false">3a2988b9e01db078</guid>
+<pubDate>Wed, 30 Dec 2026 15:21:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504647"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504647"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断</title>
+<link>https://www.oschina.net/news/504645</link>
+<guid isPermaLink="false">46e0ed64c78ce2b7</guid>
+<pubDate>Wed, 30 Dec 2026 15:21:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504645"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504645"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>马斯克：22 万块 GB300 训练完 3.6T 模型只要 20 天，旧 JAX 栈要半年</title>
+<link>https://www.oschina.net/news/504616</link>
+<guid isPermaLink="false">f852a6f5b2cfd1f5</guid>
+<pubDate>Wed, 30 Dec 2026 15:21:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504616"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504616"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台</title>
+<link>https://www.oschina.net/news/504643</link>
+<guid isPermaLink="false">c0288160f9460e97</guid>
+<pubDate>Wed, 30 Dec 2026 07:17:53 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504643"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504643"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>deepin 27 前瞻：把操作系统，做成所有 Agent 的安全底座</title>
+<link>https://www.oschina.net/news/504642</link>
+<guid isPermaLink="false">2316058ada5ea1fb</guid>
+<pubDate>Wed, 30 Dec 2026 07:17:53 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504642"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504642"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板</title>
+<link>https://www.oschina.net/news/504635</link>
+<guid isPermaLink="false">68d0c785dd1b6825</guid>
+<pubDate>Wed, 30 Dec 2026 07:17:53 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504635"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504635"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”</title>
+<link>https://www.oschina.net/news/504607</link>
+<guid isPermaLink="false">116cdcdf018d0834</guid>
+<pubDate>Wed, 30 Dec 2026 07:17:53 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504607"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504607"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”</title>
+<link>https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents</link>
+<guid isPermaLink="false">f8bd9a98e9f285c8</guid>
+<pubDate>Wed, 30 Dec 2026 07:17:53 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业</title>
+<link>https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes</link>
+<guid isPermaLink="false">361e0e549b888c7a</guid>
+<pubDate>Wed, 30 Dec 2026 00:20:51 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>JetBrains 推出 Kotlin 付费安全订阅服务“Kotlin LTS”</title>
+<link>https://www.oschina.net/news/504500/kotlin-lang-long-term-security-support</link>
+<guid isPermaLink="false">40ae6de4f4d53054</guid>
+<pubDate>Tue, 29 Dec 2026 18:41:48 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504500/kotlin-lang-long-term-security-support"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504500/kotlin-lang-long-term-security-support"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude</title>
+<link>https://www.oschina.net/news/504599</link>
+<guid isPermaLink="false">62f0051d37f62e15</guid>
+<pubDate>Tue, 29 Dec 2026 18:41:48 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504599"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504599"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Mugsun 1.0 开源中后台上线，顺带发了 uni-app x 五端组件库 v1.1.0</title>
+<link>https://www.oschina.net/news/504628</link>
+<guid isPermaLink="false">afe8183b99122522</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504628"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504628"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验</title>
+<link>https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp</link>
+<guid isPermaLink="false">e8826202660ca17a</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>🔥企业数据 安全访问平台 v6.6.0 发布</title>
+<link>https://www.oschina.net/news/504614</link>
+<guid isPermaLink="false">56f574253390d7c8</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504614"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504614"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>麒麟软件与蚂蚁密算完成互认证，国产AI机密计算实现“开箱即用”</title>
+<link>https://www.oschina.net/news/504613</link>
+<guid isPermaLink="false">9057910347d4cdea</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504613"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504613"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DDUC 2026 圆满落幕！deepin 27 揭秘重大特性，向 Agent OS 迈进</title>
+<link>https://www.oschina.net/news/504612</link>
+<guid isPermaLink="false">e63b199ad461549b</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504612"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504612"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>喜讯！deepin 全球社区版图再拓展——欧洲站正式成立！</title>
+<link>https://www.oschina.net/news/504609</link>
+<guid isPermaLink="false">881c58ba1cd5fa50</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504609"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504609"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级</title>
+<link>https://www.oschina.net/news/504604</link>
+<guid isPermaLink="false">245fcc3c044c53b0</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504604"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504604"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token</title>
+<link>https://www.oschina.net/news/504473</link>
+<guid isPermaLink="false">650540390ee46aef</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504473"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504473"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>OpenAI 展示 GPT-Ada 动画能力：写代码搭建 3D 世界，每个元素都能单独修改</title>
+<link>https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds</link>
+<guid isPermaLink="false">85ac7ca07ed723f6</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;18&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>腾讯旗下顶级 AI 部门“优图实验室”进行组织调整</title>
+<link>https://www.oschina.net/news/504522</link>
+<guid isPermaLink="false">1a1dc69deab1ba12</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504522"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504522"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包</title>
+<link>https://www.oschina.net/news/504603</link>
+<guid isPermaLink="false">4afb165ecd2bf998</guid>
+<pubDate>Tue, 29 Dec 2026 02:53:10 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504603"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504603"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>把杂事交给面板，把时间还给开发！</title>
+<link>https://www.oschina.net/news/504602</link>
+<guid isPermaLink="false">8984f3af008a928a</guid>
+<pubDate>Tue, 29 Dec 2026 02:53:10 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504602"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504602"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑</title>
+<link>https://www.oschina.net/news/504601</link>
+<guid isPermaLink="false">0dfdd3bbfaf78ae8</guid>
+<pubDate>Tue, 29 Dec 2026 02:53:10 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504601"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504601"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架</title>
+<link>https://www.oschina.net/news/504600</link>
+<guid isPermaLink="false">b310b0bbef79245b</guid>
+<pubDate>Tue, 29 Dec 2026 02:53:10 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504600"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504600"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MongoPlus 2.2.0 更新公告</title>
+<link>https://www.oschina.net/news/504597</link>
+<guid isPermaLink="false">fb88bf0ea1785e2c</guid>
+<pubDate>Mon, 28 Dec 2026 19:56:17 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504597"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504597"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>酷瓜云课堂（网校开源版）v2.0.4 发布，修复验证登录CRC32碰撞问题</title>
+<link>https://www.oschina.net/news/504593</link>
+<guid isPermaLink="false">d7a79ffba0c773fc</guid>
+<pubDate>Mon, 28 Dec 2026 19:56:17 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504593"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504593"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Claude又报丑闻，Claude Desktop，悄悄把你的电脑查了个遍</title>
+<link>https://www.oschina.net/news/504589</link>
+<guid isPermaLink="false">7c643840eb7a4bfc</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504589"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504589"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DBStats 统计分析系统 1.0.0 发布，支持自托管的网站统计与商城经营分析</title>
+<link>https://www.oschina.net/news/504587</link>
+<guid isPermaLink="false">73c1d5855e7826f2</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504587"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504587"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>喜欢一款 App，但功能和界面风格不是太满意？直接用 Prompt2App「一键复刻」</title>
+<link>https://www.oschina.net/news/504585</link>
+<guid isPermaLink="false">767134006ec6f98f</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504585"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504585"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Meerkat v1.0.0 正式版发布，服务器集群实时监控平台</title>
+<link>https://www.oschina.net/news/504570</link>
+<guid isPermaLink="false">15c30cea72fc5b8d</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504570"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504570"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>枫树浏览器创始人推出AI智能体专用浏览器Embiody 1.0，配套MCP工具BrowserDo</title>
+<link>https://www.oschina.net/news/504568</link>
+<guid isPermaLink="false">05ef9ef00a0308e5</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504568"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504568"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DBPanel 1.1.10 发布：网站过载保护、Node.js 托管和 DBStats 极速安装</title>
+<link>https://www.oschina.net/news/504564</link>
+<guid isPermaLink="false">cdacae8e48eed319</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504564"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504564"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>《EdgeOne 自动部署》插件发布，Z-BlogPHP 接入 EdgeOne Makers</title>
+<link>https://www.oschina.net/news/504563</link>
+<guid isPermaLink="false">3e8bd576068355ec</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504563"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504563"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型</title>
+<link>https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash</link>
+<guid isPermaLink="false">a17b063cf54116de</guid>
+<pubDate>Mon, 28 Dec 2026 08:51:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战</title>
+<link>https://www.oschina.net/news/504562/mateone-0-3-0-released</link>
+<guid isPermaLink="false">8018a46b3afc80c3</guid>
+<pubDate>Mon, 28 Dec 2026 01:23:16 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504562/mateone-0-3-0-released"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504562/mateone-0-3-0-released"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付</title>
+<link>https://www.oschina.net/news/504567</link>
+<guid isPermaLink="false">209fda620adb27fd</guid>
+<pubDate>Sun, 27 Dec 2026 21:03:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504567"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504567"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>XXL-AI v2.1.1 发布｜AI应用开发平台</title>
+<link>https://www.oschina.net/news/504566</link>
+<guid isPermaLink="false">93caf6c059c9f280</guid>
+<pubDate>Sun, 27 Dec 2026 21:03:25 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504566"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504566"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Claude Code 负责人：我们正在步入“软件奇点”时代</title>
+<link>https://www.oschina.net/news/504519/boris-cherny-software-singularity</link>
+<guid isPermaLink="false">608e9e3623407586</guid>
+<pubDate>Sun, 27 Dec 2026 09:26:59 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504519/boris-cherny-software-singularity"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;14&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504519/boris-cherny-software-singularity"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>企业数据安全访问：DreamFactory 与 ApiGo 的两种思路</title>
+<link>https://www.oschina.net/news/504557</link>
+<guid isPermaLink="false">ac8407186438320d</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504557"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504557"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级</title>
+<link>https://www.oschina.net/news/504556</link>
+<guid isPermaLink="false">ffa6799e5f92563a</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504556"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504556"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>【AI 智能运维平台】本周更新：AI 智能体支持后台执行、追加指令与任务排队</title>
+<link>https://www.oschina.net/news/504554</link>
+<guid isPermaLink="false">b0171f42c54fc1ba</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504554"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504554"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Go Learning &amp; Documentation Translations 简体中文版 v2 正式上线</title>
+<link>https://www.oschina.net/news/504553</link>
+<guid isPermaLink="false">27278768ab7d351e</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504553"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504553"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话</title>
+<link>https://www.oschina.net/news/504550</link>
+<guid isPermaLink="false">c6ff937684c23bf1</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504550"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504550"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>qData 主数据平台（qData-mdm）开源版 v1.1.0 发布：新增流程管理与任务管理，提升主数据审批与协同效率</title>
+<link>https://www.oschina.net/news/504549</link>
+<guid isPermaLink="false">2644346ba7b15f24</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504549"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504549"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来</title>
+<link>https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson</link>
+<guid isPermaLink="false">ce992161af6e4fb6</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AI 编程工具 OpenCode 扔掉 Electron，启动速度最多快 100 倍</title>
+<link>https://www.oschina.net/news/504482/opencode-goodbye-electron</link>
+<guid isPermaLink="false">7d9096e899288552</guid>
+<pubDate>Fri, 25 Dec 2026 14:40:43 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504482/opencode-goodbye-electron"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504482/opencode-goodbye-electron"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>🔥ApiGo 接口发布平台 v5.6.3 发布</title>
+<link>https://www.oschina.net/news/504547</link>
+<guid isPermaLink="false">0a8379d90fe93cbf</guid>
+<pubDate>Fri, 25 Dec 2026 06:58:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504547"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504547"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>主数据平台1.9.0发布，专注解决单点登录和开放平台</title>
+<link>https://www.oschina.net/news/504542</link>
+<guid isPermaLink="false">70ac51a9d3c9e477</guid>
+<pubDate>Fri, 25 Dec 2026 06:58:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504542"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504542"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段</title>
+<link>https://www.oschina.net/news/504541</link>
+<guid isPermaLink="false">154f547c5b4830b6</guid>
+<pubDate>Fri, 25 Dec 2026 06:58:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504541"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504541"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复</title>
+<link>https://www.oschina.net/news/504540</link>
+<guid isPermaLink="false">c95b382117a86416</guid>
+<pubDate>Fri, 25 Dec 2026 06:58:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504540"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504540"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘</title>
+<link>https://www.oschina.net/news/504539</link>
+<guid isPermaLink="false">016b619d5e0be7e2</guid>
+<pubDate>Fri, 25 Dec 2026 06:58:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504539"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504539"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>JimuReport v2.6.0 发布，新增树形报表与分栏打印，支持中英日三语</title>
+<link>https://www.oschina.net/news/504538</link>
+<guid isPermaLink="false">079e2253b41c5687</guid>
+<pubDate>Fri, 25 Dec 2026 06:58:32 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504538"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504538"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless</title>
+<link>https://www.oschina.net/news/504527</link>
+<guid isPermaLink="false">8e94efce1cc5fba3</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504527"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504527"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>qData 数据中台开源版 v2.0.1 发布：完善元数据管理功能，优化整库离线同步目标表清单</title>
+<link>https://www.oschina.net/news/504523</link>
+<guid isPermaLink="false">13cff8293a955635</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504523"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504523"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>服务“三农”！银河麒麟助力国元保险农险终端全栈国产化</title>
+<link>https://www.oschina.net/news/504520</link>
+<guid isPermaLink="false">656107ce2612d99e</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504520"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504520"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Radar v8.0 管理端视觉大焕新</title>
+<link>https://www.oschina.net/news/504518</link>
+<guid isPermaLink="false">15be7fa7fe820d88</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504518"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504518"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>小猫开源-在线考试系统发布 v6.6.0 版本</title>
+<link>https://www.oschina.net/news/504517</link>
+<guid isPermaLink="false">f93f670e93a3bb14</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504517"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504517"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>算力和存储，为什么不一定要一起长大？</title>
+<link>https://www.oschina.net/news/504512</link>
+<guid isPermaLink="false">a66dd688cc154055</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504512"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504512"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快</title>
+<link>https://www.oschina.net/news/504503/blood-lang</link>
+<guid isPermaLink="false">f29e5c7b7bd421a8</guid>
+<pubDate>Thu, 24 Dec 2026 14:22:46 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504503/blood-lang"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;13&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504503/blood-lang"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>qData 主数据平台（qData-mdm）专业版 v1.0.0 首发上线：12 大核心功能模块全面打造主数据全生命周期管理体系！</title>
+<link>https://www.oschina.net/news/504511</link>
+<guid isPermaLink="false">7b0566f2f2cf3d6a</guid>
+<pubDate>Thu, 24 Dec 2026 06:25:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504511"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504511"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SPL智能人力资源管理系统开源 v0.2.2</title>
+<link>https://www.oschina.net/news/504506</link>
+<guid isPermaLink="false">a840776c89ba1821</guid>
+<pubDate>Thu, 24 Dec 2026 06:25:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504506"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504506"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅</title>
+<link>https://www.oschina.net/news/504505</link>
+<guid isPermaLink="false">8e08172e04e0c350</guid>
+<pubDate>Thu, 24 Dec 2026 06:25:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504505"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504505"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GPT-Ada 两天写出 37.5 万行代码，OpenAI 先向少数伙伴开放</title>
+<link>https://www.oschina.net/news/504442/openai-voyager-gpt-ada</link>
+<guid isPermaLink="false">16f0b550edf34dd5</guid>
+<pubDate>Thu, 24 Dec 2026 06:25:47 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504442/openai-voyager-gpt-ada"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504442/openai-voyager-gpt-ada"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Go Agent 框架 covonaut 发布 1.1.9：集中加固安全、并发与协议健壮性</title>
+<link>https://www.oschina.net/news/504504</link>
+<guid isPermaLink="false">3976c674912114a2</guid>
+<pubDate>Wed, 23 Dec 2026 13:31:23 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504504"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504504"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议</title>
+<link>https://www.oschina.net/news/504492</link>
+<guid isPermaLink="false">3a33919465e0596a</guid>
+<pubDate>Wed, 23 Dec 2026 13:31:23 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504492"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504492"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源</title>
+<link>https://www.oschina.net/news/504489</link>
+<guid isPermaLink="false">4a49ea067bc00aa5</guid>
+<pubDate>Wed, 23 Dec 2026 13:31:23 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504489"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504489"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>移远开发者专访 | 物联之外，静待花开</title>
+<link>https://www.oschina.net/news/504472</link>
+<guid isPermaLink="false">9ef2518544065e05</guid>
+<pubDate>Wed, 23 Dec 2026 13:31:23 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504472"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;12&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504472"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>拓元AI 首发上线 Seedance 2.6 &amp; 2.6 Flash ，这次把价格也打下来了</title>
+<link>https://www.oschina.net/news/504485</link>
+<guid isPermaLink="false">a07e9cef75f23955</guid>
+<pubDate>Wed, 23 Dec 2026 05:45:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504485"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504485"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>qData 数据中台专业版 v3.0.3 发布：重构数据清洗体系，支持40+种内置规则，升级多源数据离线与实时接入能力</title>
+<link>https://www.oschina.net/news/504483</link>
+<guid isPermaLink="false">b6e7ecc50081f289</guid>
+<pubDate>Wed, 23 Dec 2026 05:45:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504483"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504483"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>麒心筑梦·匠心铸魂｜麒麟软件蝉联“2026 HRoot卓越雇主”</title>
+<link>https://www.oschina.net/news/504476</link>
+<guid isPermaLink="false">f10fe2930a4b65a4</guid>
+<pubDate>Wed, 23 Dec 2026 05:45:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504476"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504476"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>🔥 Jync v2.8.0 · 同实例直写、并行增量与运行时调优</title>
+<link>https://www.oschina.net/news/504475</link>
+<guid isPermaLink="false">a0ae31231c87e018</guid>
+<pubDate>Wed, 23 Dec 2026 05:45:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504475"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504475"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>水果票据 FruitInvoice v1.3.0：基于 RapidOCR 与 PySide6 的纯本地离线发票识别与查重台账工具</title>
+<link>https://www.oschina.net/news/504474</link>
+<guid isPermaLink="false">76da3cbba9a72303</guid>
+<pubDate>Wed, 23 Dec 2026 05:45:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504474"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504474"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入</title>
+<link>https://www.oschina.net/news/504444/kimi-k3-2-flash</link>
+<guid isPermaLink="false">647974d25a90843a</guid>
+<pubDate>Wed, 23 Dec 2026 05:45:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504444/kimi-k3-2-flash"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504444/kimi-k3-2-flash"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制</title>
+<link>https://www.oschina.net/news/504445</link>
+<guid isPermaLink="false">622ff677fcf04a2d</guid>
+<pubDate>Wed, 23 Dec 2026 05:45:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504445"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;17&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504445"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>GPUWorks 开源版 v26.13.0 版本发布！</title>
+<link>https://www.oschina.net/news/504471</link>
+<guid isPermaLink="false">f6f6b7426cf97fa5</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504471"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504471"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DBErp 3.0.11 正式发布：主程序更新改由 DBPanel 执行</title>
+<link>https://www.oschina.net/news/504460</link>
+<guid isPermaLink="false">0c2058f18a3fd9fe</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504460"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504460"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DBPanel 1.1.9 发布：珑大产品可在面板内在线更新</title>
+<link>https://www.oschina.net/news/504457</link>
+<guid isPermaLink="false">9d0abda6fb5357fc</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504457"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504457"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>开源组织权限底座 OrgAuth 1.0.0-rc14 发布，给业务系统和 AI Agent 一套共用的权限判定</title>
+<link>https://www.oschina.net/news/504456</link>
+<guid isPermaLink="false">d3fa66bb17023caa</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504456"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504456"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>MyPanel v2.1发布，新增内网穿透功能，本地网站直接外网访问！</title>
+<link>https://www.oschina.net/news/504454</link>
+<guid isPermaLink="false">20210e582cb9d829</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504454"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504454"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>资格认证助手发布，帮助黑龙江老年人简化养老待遇认证流程</title>
+<link>https://www.oschina.net/news/504453</link>
+<guid isPermaLink="false">44afcc6af52a400b</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504453"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504453"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>qKnow 智能体构建平台专业版 v3.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署</title>
+<link>https://www.oschina.net/news/504451</link>
+<guid isPermaLink="false">0e02bc3339e67d61</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504451"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504451"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>SeasAGI 0.2.7 发布：网关应该长在你自己的机器上</title>
+<link>https://www.oschina.net/news/504447</link>
+<guid isPermaLink="false">dda56cb9baf622f7</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504447"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504447"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Dante Cloud 之 Spring Boot 4.2.0 升级实战指南</title>
+<link>https://www.oschina.net/news/504443</link>
+<guid isPermaLink="false">cabf8798c1e39ced</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504443"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504443"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>开源版23.0发布，禅道正式迈向“智能研发工厂”，AI对话和智能体支持编码，工时和需求规模增加按人天记录，表单支持自动保存，看板样式升级</title>
+<link>https://www.oschina.net/news/504324</link>
+<guid isPermaLink="false">3fdb8afa0743276b</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504324"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504324"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Anthropic 开源“类 Rust”新编程语言 Rattle，希望实现代码的端到端验证</title>
+<link>https://www.oschina.net/news/504419/anthropics-rattle</link>
+<guid isPermaLink="false">b5ba977a188a29f8</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504419/anthropics-rattle"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;16&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504419/anthropics-rattle"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DeepSeek 上线“语音助手”，支持四种音色切换</title>
+<link>https://www.oschina.net/news/504393</link>
+<guid isPermaLink="false">af4c250679b0f17e</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504393"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504393"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Mojo 编程语言 v1.3.0 发布，主打 GPU 编程、高性能计算和 AI 推理</title>
+<link>https://www.oschina.net/news/504388/mojolang-1-3-0</link>
+<guid isPermaLink="false">2b71f631d5884ac1</guid>
+<pubDate>Tue, 22 Dec 2026 11:49:45 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504388/mojolang-1-3-0"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;20&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504388/mojolang-1-3-0"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>知语言0.3.59发布，对嵌入式开发做出大量精细支持</title>
+<link>https://www.oschina.net/news/504441</link>
+<guid isPermaLink="false">3027fb509c2983b7</guid>
+<pubDate>Tue, 22 Dec 2026 04:13:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504441"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;11&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504441"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>VirtualBox 前开发者正考虑创建 fork 分支，以避免它“消亡”</title>
+<link>https://www.oschina.net/news/504391/virtualbox-fork-likely</link>
+<guid isPermaLink="false">f7bbee0881780c65</guid>
+<pubDate>Tue, 22 Dec 2026 04:13:57 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504391/virtualbox-fork-likely"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;19&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504391/virtualbox-fork-likely"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>cc4g v0.4.0 发布，Web图形化AI工作台</title>
+<link>https://www.oschina.net/news/504440</link>
+<guid isPermaLink="false">bb0f82bf63f2f0f4</guid>
+<pubDate>Mon, 21 Dec 2026 16:58:31 +0000</pubDate>
+<description>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504440"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;a href="https://www.oschina.net/news/504440"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Apache Doris 4.2 正式发布：全面增强 AI 搜索、Agent 可观测性与湖仓分析能力</title>
+<link>https://www.oschina.net/news/504437</link>
+<guid isPermaLink="false">921b8b930cd4dd45</guid>
+<pubDate>Mon, 21 Dec 2026 16:58:31 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504437"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;4&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504437"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>一句话生成你想要的应用，Prompt2App 到底有多强？</title>
+<link>https://www.oschina.net/news/504435</link>
+<guid isPermaLink="false">79f40e3abcfbdb58</guid>
+<pubDate>Mon, 21 Dec 2026 16:58:31 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504435"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;5&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504435"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>RuleGo v1.1.0 发布：国产轻量级、全场景、新一代组件编排规则引擎</title>
+<link>https://www.oschina.net/news/504429</link>
+<guid isPermaLink="false">75e54666e9094196</guid>
+<pubDate>Mon, 21 Dec 2026 16:58:31 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504429"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;6&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504429"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>无名大叔系统优化工具箱(3z9wOpt) v1.2.1 发布：14.6MB 单文件的 Windows 系统优化工具箱</title>
+<link>https://www.oschina.net/news/504427</link>
+<guid isPermaLink="false">dec08819288bacc5</guid>
+<pubDate>Mon, 21 Dec 2026 16:58:31 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504427"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;7&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504427"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Claude Code + GPT-6.3 Astra 提速实战：减少重复搜索、测试和会话压缩耗时</title>
+<link>https://www.oschina.net/news/504425</link>
+<guid isPermaLink="false">e96d97d7031013cc</guid>
+<pubDate>Mon, 21 Dec 2026 16:58:31 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504425"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;9&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504425"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>Bun 1.5 来了，这次不用 Rust 重写</title>
+<link>https://www.oschina.net/news/504408/bun-v1-5</link>
+<guid isPermaLink="false">d4db103b9f0ad80c</guid>
+<pubDate>Mon, 21 Dec 2026 16:58:31 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504408/bun-v1-5"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;15&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504408/bun-v1-5"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>termlet v0.0.14.2发布，一个便携级、多标签、支持常见协议和文件传输、界面极简的字符终端客户端软件</title>
+<link>https://www.oschina.net/news/504426</link>
+<guid isPermaLink="false">77a21c4d0265b8e2</guid>
+<pubDate>Mon, 21 Dec 2026 07:04:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504426"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;8&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504426"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+<item>
+<title>DBShop 5.0.0-rc.4 发布：统计接入、分类展示与后台权限更清楚</title>
+<link>https://www.oschina.net/news/504424</link>
+<guid isPermaLink="false">6e3cec8912087ac0</guid>
+<pubDate>Mon, 21 Dec 2026 07:04:49 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504424"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</description>
+<content:encoded>&lt;p&gt;&lt;b&gt;热度：&lt;/b&gt;10&lt;/p&gt; &lt;p&gt;&lt;a href="https://www.oschina.net/news/504424"&gt;搜索这条新闻&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
+</channel>
+</rss>
